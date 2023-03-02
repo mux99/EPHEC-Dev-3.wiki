@@ -5,7 +5,7 @@
 
 |Name|Github Username|Personal US described|Personal US implemented|
 |---|---|---|---|
-|[name 1]|[username]|[US Link]|[US Link]|
+|[Moers Simon]|[thePFLy]|[US Link]|[US Link]|
 |[name 2]|[username]|[US Link]|[US Link]|
 |[name 3]|[username]|[US Link]|[US Link]|
 |[name 4]|[username]|[US Link]|[US Link]|
