@@ -1,38 +1,36 @@
-# Dev Web - Groupe [7] - Projet [TimeWeaver]
+# Dev Web - Groupe [7] - Project [TimeWeaver]
 
 
-## Membres du groupe
+## Group Members
 
-|Nom|Pseudo Github|US personnelle décrite|US personelle implémentée|
+|Name|Github Username|Personal US described|Personal US implemented|
 |---|---|---|---|
-|[nom étud 1]|[pseudo]|[Lien US]|[Lien US]|
-|[nom étud 2]|[pseudo]|[Lien US]|[Lien US]|
-|[nom étud 3]|[pseudo]|[Lien US]|[Lien US]|
-|[nom étud 4]|[pseudo]|[Lien US]|[Lien US]|
-|[nom étud 5]|[pseudo]|[Lien US]|[Lien US]|
+|[name 1]|[username]|[US Link]|[US Link]|
+|[name 2]|[username]|[US Link]|[US Link]|
+|[name 3]|[username]|[US Link]|[US Link]|
+|[name 4]|[username]|[US Link]|[US Link]|
+|[name 5]|[username]|[US Link]|[US Link]|
 
-# Description du projet
+# Project Description
+The client wants a tool to manage events timelines for creative works. The application cab create timelines, add events to them and define time periods. The timelines are fully customizable in term of appearance as well as the length of years, months and weeks. The timelines can be grouped in projects for organizational purpose. It is also possible to collaborate with other users on a same project.
 
-Le client veut un outil pour gérer des chronologies d'événements dans le cadre de travaux créatifs. L'application permet de créer des lignes du temps et d'y ajouter des événements et de définir des périodes. Les lignes du temps sont complètement paramétrables en terme d'apparence et de subdivision en années, mois et semaines. Les lignes du temps peuvent être regroupées en projets par souci d'organisation. Il est aussi possible de travailler à plusieurs sur un même projet 
+# Contacts with client
 
-* Contacts clients
+# Chosen Technologies
 
-# Technologies choisies
+* Backend: Ruby on Rails
+* Frontend: Angular
+* Database: PostgreSQL
 
-* Ruby on Rails
-* Angular
-* PostgreSQL
+# Project Websites
 
-# Site du projet
+* [project website](https://url_to_fill)
+* [Video presentation](https://url_to_fill)
 
-[Accès au site du projet](https://url_to_fill)
-
-# Liens vers les outils
+# Tools links
 
 
-* [Gestionnaire de tâches](https://trello.com/w/espacedetravailuser36449186/home)
-* [Gestionnaire de Temps](https://app.clockify.me/projects/63e0f196e057bd20326b5047/edit)
-* [Fichier de suivi](https://url_to_fill)
-* [Documentation de l'API](https://url_to_fill)
-* [[Vidéo de présentation du projet final](https://url_to_fill/)](https://url_to_fill)
-* ...
+* [Task manager](https://trello.com/w/espacedetravailuser36449186/home)
+* [Time Manager](https://app.clockify.me/projects/63e0f196e057bd20326b5047/edit)
+* [Trace file](https://url_to_fill)
+* [API documentation](https://url_to_fill)
