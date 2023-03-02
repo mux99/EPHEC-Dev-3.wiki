@@ -15,11 +15,13 @@
 
 Le client veut un outil pour gérer des chronologies d'événements dans le cadre de travaux créatifs. L'application permet de créer des lignes du temps et d'y ajouter des événements et de définir des périodes. Les lignes du temps sont complètement paramétrables en terme d'apparence et de subdivision en années, mois et semaines. Les lignes du temps peuvent être regroupées en projets par souci d'organisation. Il est aussi possible de travailler à plusieurs sur un même projet 
 
+* Contacts clients
+
 # Technologies choisies
 
-* Backend
-* frontend
-* ...
+* Ruby on Rails
+* Angular
+* PostgreSQL
 
 # Site du projet
 
