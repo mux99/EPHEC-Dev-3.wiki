@@ -12,6 +12,7 @@
 
 # Project Description
 The client wants a tool to manage events timelines for creative works. The application cab create timelines, add events to them and define time periods. The timelines are fully customizable in term of appearance as well as the length of years, months and weeks. The timelines can be grouped in projects for organizational purpose. It is also possible to collaborate with other users on a same project.
+Le client cherche un moyen de remplacer certaines applications comme par exemple [Aeon Timelines](https://timeline.app/) qui coute 58€ + 22€ pour chaques mises à jour à partir d'un an.
 
 # Contacts with client
 
