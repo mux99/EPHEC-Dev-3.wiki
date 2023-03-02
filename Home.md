@@ -16,6 +16,7 @@ The client wants a tool to manage events timelines for creative works. The appli
 
 # Contacts with client
 
+
 # Chosen Technologies
 
 * Backend: Ruby on Rails
