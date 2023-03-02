@@ -11,8 +11,11 @@
 |[name 4]|[username]|[US Link]|[US Link]|
 
 # Project Description
-The client wants a tool to manage events timelines for creative works. The application cab create timelines, add events to them and define time periods. The timelines are fully customizable in term of appearance as well as the length of years, months and weeks. The timelines can be grouped in projects for organizational purpose. It is also possible to collaborate with other users on a same project.
-Le client cherche un moyen de remplacer certaines applications comme par exemple [Aeon Timelines](https://timeline.app/) qui coute 58€ + 22€ pour chaques mises à jour à partir d'un an.
+## Client
+Our client is a fan of worldbuilding who wants a software that can create and manage timelines of fictional worlds.
+## Project
+The client wants a tool to manage events timelines for creative works. The application cab create timelines, add events to them and define time periods. The timelines are fully customizable in term of appearance as well as the length of years, months and weeks. The timelines can be grouped in projects for organizational purpose. It is also possible to collaborate with other users on a same project.  
+The client wants a replacement for other software like [Aeon Timelines](https://timeline.app/) which works well for making timelines but is very expensive (58€ for a year of updates then 22€ more for each update).
 
 # Contacts with client
 
