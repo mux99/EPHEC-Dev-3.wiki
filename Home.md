@@ -20,7 +20,7 @@ The client wants a tool to manage events timelines for creative works. The appli
 The client wants a replacement for other software like [Aeon Timelines](https://timeline.app/) which works well for making timelines but is very expensive (58€ for a year of updates then 22€ more for each update).
 ### target audience
 
-# Contacts with client
+## Contacts with client
 
 
 # Chosen Technologies
