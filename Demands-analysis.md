@@ -7,7 +7,7 @@
 * As a User, I need to be able to log out of your account, in order to change account
 * As a User, I need to have the possibility to modify their profile, in order to change account information
 * As a Premium User, I need to be able to customize the theme and other settings, in order to make the site more user friendly
-* As a User, I need to have the list of the different projects to create, in order to to have a global view of my account
+* As a User, I need to have the list of the different projects created, in order to to have a global view of my account
 * As a User, I need to be able to accept or refuse a contribution request, in order to work on a project with other users
 * As a User, I need to be able to pay a certain amount of money, in order to work on more than 3 timelines in a project
 * As a User, I need to be able to create a project, in order to then add timelines etc
