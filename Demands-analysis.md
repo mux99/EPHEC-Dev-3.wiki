@@ -1,4 +1,4 @@
-#  US
+#  User stories
 * As a visitor, I need to get an overview of the site, in order to demonstrate the usefulness of the platform
 * As a visitor, I need to the possibility of logging in, in order to to have access to my projects as a user
 * As a visitor, I need to the possibility of registering, in order to be able to access the site and create projects
