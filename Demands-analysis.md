@@ -1,5 +1,5 @@
 #  User stories
-* As a visitor, I need to get an overview of the site, in order to demonstrate the usefulness of the platform
+[* As a visitor, I need to get an overview of the site, in order to demonstrate the usefulness of the platform](https://trello.com/c/bItM67DX/1-overview-of-website)
 * As a visitor, I need to the possibility of logging in, in order to to have access to my projects as a user
 * As a visitor, I need to the possibility of registering, in order to be able to access the site and create projects
 * As a visitor, I need to have an idea/example of possible projects, in order to get an idea of ​​the possibilities and find inspiration to carry out future concrete projects.
