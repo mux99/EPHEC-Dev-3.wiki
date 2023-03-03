@@ -7,7 +7,7 @@
 |---|---|---|---|
 |[Moers Simon]|[thePFLy]|[US Link]|[US Link]|
 |[Cruquenaire Achille]|[MIKObscura]|[US Link]|[US Link]|
-|[name 3]|[username]|[US Link]|[US Link]|
+|[Gendebien Jonas]|[jgendebien]|[US Link]|[US Link]|
 |[name 4]|[username]|[US Link]|[US Link]|
 
 # Project Description
