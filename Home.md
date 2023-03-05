@@ -12,8 +12,9 @@
 
 # Project Description
 ## Client
-Our client does creative writing and worldbuilding as a hobby and wants an application that can help him manage timelines in the different projects he has.
+Our client does creative writing and worldbuilding as a hobby and wants an application that can help him manage timelines in the different projects he has. At the moment the client uses Excel or plain old paper to manage the timelines of his various projects, he wants the application to be able to centralize his work and to make it more readable.
 ## Project
+
 ### What is the project
 The client wants a tool to manage events timelines for creative works. The application cab create timelines, add events to them and define time periods. The timelines are fully customizable in term of appearance as well as the length of years, months and weeks. The timelines can be grouped in projects for organizational purpose. It is also possible to collaborate with other users on a same project.  
 ### concurrents / alternatives
