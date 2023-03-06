@@ -1,4 +1,4 @@
-#  User stories
+<!-- #  User stories
 * [ As a visitor, I need to get an overview of the site, in order to demonstrate the usefulness of the platform](https://trello.com/c/bItM67DX/1-overview-of-website)
 * [ As a visitor, I need to the possibility of logging in, in order to to have access to my projects as a user](https://trello.com/c/HiZpUyC3/2-log-in)
 * [ As a visitor, I need to the possibility of registering, in order to be able to access the site and create projects](https://trello.com/c/MRw4o62E/3-registering)
@@ -23,4 +23,4 @@
 * [ As a User, I need to save your entire project or a timeline in pdf, in order to have access to a graphical representation of the project/timeline](https://trello.com/c/6i3wkjcG/21-save-project-timeline-to-pdf)
 * [ As a Premium User, I need to be able to export a project in a format that can be read by the application, in order to give other users a copy of the project they can use themselves](https://trello.com/c/dUBrtFpm/22-export-a-project)
 * [ As a Premium User, I need to create a new project from a local file, in order to have access to a graphical representation of the project/timeline](https://trello.com/c/RCg1QXUs/23-create-a-new-project-from-a-local-file)
-* [ As a User, I need to open a local read-only project, in order to have access to a graphical representation of the project/timeline](https://trello.com/c/9i5cTLhN/24-open-a-local-read-only-project)
+* [ As a User, I need to open a local read-only project, in order to have access to a graphical representation of the project/timeline](https://trello.com/c/9i5cTLhN/24-open-a-local-read-only-project) -->
