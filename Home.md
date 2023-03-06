@@ -5,10 +5,10 @@
 
 |Name|Github Username|Personal US described|Personal US implemented|
 |---|---|---|---|
-|[Moers Simon]|[thePFLy]|[US Link]|[US Link]|
-|[Cruquenaire Achille]|[MIKObscura]|[US Link]|[US Link]|
-|[Gendebien Jonas]|[jgendebien]|[US Link]|[US Link]|
-|[name 4]|[username]|[US Link]|[US Link]|
+|[Moers Simon]|[thePFLy]|[US Link]|--TBD--|
+|[Cruquenaire Achille]|[MIKObscura]|[US Link]|--TBD--|
+|[Gendebien Jonas]|[jgendebien]|[US Link]|--TBD--|
+|[name 4]|[username]|[US Link]|--TBD--|
 
 # Project Description
 ## Client
