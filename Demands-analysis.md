@@ -1,5 +1,4 @@
-# trello
-[here](https://trello.com/b/1DLdRmif/us-client)
+# [trello](https://trello.com/b/1DLdRmif/us-client)
 
 
 
