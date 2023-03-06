@@ -31,9 +31,15 @@ TimeWeaver is more user-friendly and ergonomics than alternatives.
 
 # Chosen Technologies
 
+### Technologies list
 * Backend: Ruby on Rails
 * Frontend: Angular
 * Database: PostgreSQL
+
+### Chosen Technologies justification
+--TDB--
+### Database justification 
+--DTB--
 
 # Project Websites
 
