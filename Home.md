@@ -24,10 +24,6 @@ The target audience of our project is mainly people who do world-building and hi
 ### competitors / alternatives
 The client wants a replacement for other software like [Aeon Timelines](https://timeline.app/) which works well for making timelines but is very expensive (58€ for a year of updates then 22€ more for each update).
 
-## Contacts with client
-### _March 6, 2023_: 
-**test:** The client tested the homepage of the future website to 
-**feedback:** His feedback is that 
 # Chosen Technologies
 
 * Backend: Ruby on Rails
