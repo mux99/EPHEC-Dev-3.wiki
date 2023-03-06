@@ -26,8 +26,9 @@ The client wants a replacement for other software like [Aeon Timelines](https://
 ### target audience
 
 ## Contacts with client
-
-
+### _March 6, 2023_: 
+**test:** The client tested the homepage of the future website to 
+**feedback:** His feedback is that 
 # Chosen Technologies
 
 * Backend: Ruby on Rails
