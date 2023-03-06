@@ -12,12 +12,16 @@
 
 # Project Description
 ## Client
-Our client does creative writing and worldbuilding as a hobby and wants an application that can help him manage timelines in the different projects he has. At the moment the client uses Excel or plain old paper to manage the timelines of his various projects, he wants the application to be able to centralize his work and to make it more readable.
+Our client does creative writing and world-building as a hobby and wants an application that can help him manage timelines in the different projects he has. At the moment the client uses Excel or plain old paper to manage the timelines of his various projects, he wants the application to be able to centralize his work and to make it more readable.
 ## Project
 
 ### What is the project
 The client wants a tool to manage events timelines for creative works. The application cab create timelines, add events to them and define time periods. The timelines are fully customizable in term of appearance as well as the length of years, months and weeks. The timelines can be grouped in projects for organizational purpose. It is also possible to collaborate with other users on a same project.  
-### concurrents / alternatives
+
+### target users
+The target audience of our project is mainly people who do world-building and history teachers. The goal is to help them to manage timelines with a complete application and an ergonomic interface.
+
+### competitors / alternatives
 The client wants a replacement for other software like [Aeon Timelines](https://timeline.app/) which works well for making timelines but is very expensive (58€ for a year of updates then 22€ more for each update).
 ### target audience
 
