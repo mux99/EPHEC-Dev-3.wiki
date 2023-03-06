@@ -24,6 +24,12 @@ The target audience of our project is mainly people who do world-building and hi
 ### competitors / alternatives
 The client wants a replacement for other software like [Aeon Timelines](https://timeline.app/) which works well for making timelines but is very expensive (58€ for a year of updates then 22€ more for each update).
 
+### Advantages compared to the competitor
+Our solution is better than others for many reasons.
+Firstly, with TimeWeaver you can customize by example the number of hours of a year etc.
+Secondly, the application is more user-friendly and ergonomics.
+Finally, contrary to Aeon timeline, TimeWeaver is free and you can subscribe to TimeWeaver premium in order to have more options 
+
 # Chosen Technologies
 
 * Backend: Ruby on Rails
