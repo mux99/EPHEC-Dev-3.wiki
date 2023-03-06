@@ -4,11 +4,11 @@
 ## Group Members
 
 |Name|Github Username|Personal US described|Personal US implemented|
-|---|---|---|---|
-|[Moers Simon]|[thePFLy]|[US Link]|--TBD--|
-|[Cruquenaire Achille]|[MIKObscura]|[US Link]|--TBD--|
-|[Gendebien Jonas]|[jgendebien]|[US Link]|--TBD--|
-|[name 4]|[username]|[US Link]|--TBD--|
+|---|:---:|:---:|---|
+|Moers Simon|thePFLy|[here](https://github.com/mux99/TimeWeaver/wiki/Demands-analysis#moers-simon)|--TBD--|
+|Cruquenaire Achille|MIKObscura|[here](https://github.com/mux99/TimeWeaver/wiki/Demands-analysis#cruquenaire-achille)|--TBD--|
+|Gendebien Jonas|jgendebien|[here](https://github.com/mux99/TimeWeaver/wiki/Demands-analysis#gendebien-jonas)|--TBD--|
+|Dourov Maxime|mux99|[here](https://github.com/mux99/TimeWeaver/wiki/Demands-analysis#gendebien-jonas)|--TBD--|
 
 # Project Description
 ## Client
