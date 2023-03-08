@@ -1,6 +1,6 @@
 # all user stories: [trello](https://trello.com/b/1DLdRmif/us-client)
 
-# Personal User Stories
+# personal user stories
 ## Moers Simon
 ## Cruquenaire Achille
 ## Gendebien Jonas
