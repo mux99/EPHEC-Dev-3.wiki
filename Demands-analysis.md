@@ -1,10 +1,10 @@
 # all user stories: [trello](https://trello.com/b/1DLdRmif/us-client)
 
-# personal user stories
-## Moers Simon
-## Cruquenaire Achille
-## Gendebien Jonas
-## Dourov Maxime
+## personal user stories
+### Moers Simon
+### Cruquenaire Achille
+### Gendebien Jonas
+### Dourov Maxime
 
 
 <!-- #  User stories
