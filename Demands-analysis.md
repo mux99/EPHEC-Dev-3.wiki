@@ -1,10 +1,10 @@
 # all user stories: [trello](https://trello.com/b/1DLdRmif/us-client)
 
 ## personal user stories
-### Moers Simon
-### Cruquenaire Achille
-### Gendebien Jonas
-### Dourov Maxime
+### [Moers Simon](https://trello.com/c/wqngQGwM/8-list-of-projects-created)
+### [Cruquenaire Achille](https://trello.com/c/p93SshRU/25-add-timeline-to-a-project)
+### [Gendebien Jonas](https://trello.com/c/kr41gAw9/17-add-event-to-the-timeline)
+### [Dourov Maxime](https://trello.com/c/3ZJnT8pX/11-create-project)
 
 
 <!-- #  User stories
