@@ -37,7 +37,9 @@ TimeWeaver is more user-friendly and ergonomics than alternatives.
 * Database: PostgreSQL
 
 ### Chosen Technologies justification
---TDB--
+we chose frameork ruby ​​on rails for the backend because it seems the most optimized for rapid development and is an asset for building a scalable application. In addition, Rails has a large community of active developers which means that a lot of resources are available.
+The last reason being that the other backend frameworks did not suit us. Node js was a possibility but it requires knowledge of JavaScript, which can be a hindrance. It is also single-threaded, which can lead to performance issues under heavy load.
+
 ### Database justification 
 --DTB--
 
