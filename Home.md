@@ -45,7 +45,7 @@ Firstly is that it is the most used in the professional environment and provides
 Vue js was a possibility but has a smaller community than react and angular.
 Secondly, react being a library involving a certain weight on the client side. This would be an issue since we need to manage a lot of data on the client side. It's why Angular was the best choice for us.
 
-### Database justification 
+For the database, we chose PostgreSQL because it is free, open source and has a lot more features than other relational databases. Features like being able to store JSON and generating UUIDs are essential for us. On top of that it's very extensible which may be useful in the future if all the features PostgreSQL offers aren't enough.
 
 
 # Project Websites
