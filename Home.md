@@ -37,16 +37,16 @@ TimeWeaver is more user-friendly and ergonomics than alternatives.
 * Database: PostgreSQL
 
 ### Chosen Technologies justification
-we chose frameork ruby ​​on rails for the backend because it seems the most optimized for rapid development and is an asset for building a scalable application. In addition, Rails has a large community of active developers which means that a lot of resources are available.
-The last reason being that the other backend frameworks did not suit us. Node js was a possibility but it requires knowledge of JavaScript, which can be a hindrance. It is also single-threaded, which can lead to performance issues under heavy load.
+we chose ruby ​​on rails as a frameork for the backend because it seems the most optimized for rapid development and is an asset for building a scalable application. In addition, Rails has a large community of active developers which means that a lot of resources are available.
+The last reason being that the other backend frameworks did not suit us. Node js was a possibility but it is based on Javascript witch is not designed for back-end work. It is also single-threaded, which can lead to performance issues under heavy load. Python suffers form the same issues despite being way more suited for the task.
 
-For the frontend, angular was our choice for several reasons.
-The first is that it is the most used in the professional environment and provides us with reliability and documentation.
+For the frontend, angular was our choice for two reasons.
+Firstly is that it is the most used in the professional environment and provides us with reliability and documentation.
 Vue js was a possibility but has a smaller community than react and angular.
-Finally, react being a library involving a certain weight on the client side, which can be avoided by using angular given the astronomical quantity of objects to manage. It's why Angular was the boist choice for us.
+Secondly, react being a library involving a certain weight on the client side. This would be an issue since we need to manage a lot of data on the client side. It's why Angular was the best choice for us.
 
 ### Database justification 
---DTB--
+
 
 # Project Websites
 
