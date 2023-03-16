@@ -47,9 +47,9 @@ The last reason being that the other backend frameworks did not suit us.
 
 |Framework|advantages|disadvantages|
 |---|---|---|
-|Angular| scalability, detailed documentation, uses the MVVM pattern, often updated, Angular integrates seamlessly with other libraries|issues with migrations from older versions to newer ones, performance for big jobs|
-|Vue.js|allows you to develop large works, speed and flexibility|smaller community than react and angular, lack of resources, may face unknown integration issues|
-|ReactJs|flexible and very responsive, easier migration|react being a library involving a certain weight on the client side, long to master, lack of official documentation|
+|Angular| scalability - detailed documentation - uses the MVVM pattern - often updated - Angular integrates seamlessly with other libraries|issues with migrations from older versions to newer ones - performance for big jobs|
+|Vue.js|allows you to develop large works - speed and flexibility|smaller community than react and angular - lack of resources - may face unknown integration issues|
+|ReactJs|flexible and very responsive - easier migration|react being a library involving a certain weight on the client side - long to master - lack of official documentation|
 
 
 
