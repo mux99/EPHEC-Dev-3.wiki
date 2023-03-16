@@ -38,8 +38,11 @@ TimeWeaver is more user-friendly and ergonomics than alternatives.
 
 ### Chosen Technologies justification
 we chose ruby ​​on rails as a frameork for the backend because it seems the most optimized for rapid development and is an asset for building a scalable application. In addition, Rails has a large community of active developers which means that a lot of resources are available.
-The last reason being that the other backend frameworks did not suit us. Node js was a possibility but it is based on Javascript witch is not designed for back-end work. It is also single-threaded, which can lead to performance issues under heavy load. Python suffers form the same issues despite being way more suited for the task.  
+The last reason being that the other backend frameworks did not suit us.  
 Moreover, our backend is going to work like an API, which is a role Rails fulfills perfectly because of its built in multi-threading, caching, security, generators and plugins, unlike Django for example, which is not designed for that at all.
+Another framework we consider is ExpressJS which is more or less designed for APIs but its minimalist nature makes it very slow to set up, unlike Rails which has a lot of generators that speed up the development a lot. Rails also has built in security as well as other security related libraries like bcrypt, which makes it easier and faster to secure.  
+Flask was also an option but it's also very minimal like ExpressJS, so we picked Rails instead for similar reasons.  
+The last main option we had was Spring Boot. It is much faster and scalable than Rails and also safer due to Java being a statically typed language. However, it has a lot more libraries included out of the box, making it a lot heavier than Rails. And also doesn't have tools for database migration or backwards compatibility with previous Spring versions, both of which are handled by Rails out of the box.
 
 For the frontend, angular was our choice for two reasons.
 Firstly is that it is the most used in the professional environment and provides us with reliability and documentation.
