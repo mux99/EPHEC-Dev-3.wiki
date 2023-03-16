@@ -44,6 +44,15 @@ The last reason being that the other backend frameworks did not suit us.
 * Flask was also an option but it's also very minimal like ExpressJS, so we discarded it for similar reasons.  
 * The last main option we had was Spring Boot. It is much faster and scalable than Rails and also safer due to Java being a statically typed language. However, it has a lot more libraries included out of the box, making it a lot heavier than Rails. And also doesn't have tools for database migration or backwards compatibility with previous Spring versions, both of which are handled by Rails out of the box.
 
+
+|Framework|advantages|disadvantages|
+|---|---|---|
+|Angular| scalability, detailed documentation, uses the MVVM pattern, often updated, Angular integrates seamlessly with other libraries|issues with migrations from older versions to newer ones, performance for big jobs|
+|Vue.js|allows you to develop large works, speed and flexibility|smaller community than react and angular, lack of resources, may face unknown integration issues|
+|ReactJs|flexible and very responsive, easier migration|react being a library involving a certain weight on the client side, long to master, lack of official documentation|
+
+
+
 For the frontend, angular was our choice for two reasons.
 Firstly is that it is the most used in the professional environment and provides us with reliability and documentation.
 Vue js was a possibility but has a smaller community than react and angular.
