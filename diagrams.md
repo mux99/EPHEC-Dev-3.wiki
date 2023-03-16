@@ -7,7 +7,7 @@ the angular front end has three types of interactions with the rails backend:
 - the rails back end stores all infos in the DB (see diagram below)
 
 ## Database diagram
-![](https://cdn.discordapp.com/attachments/1072259094079090728/1083332716038201344/image.png)
+![](https://media.discordapp.net/attachments/1081507557023170620/1085874347547295895/image.png?width=1270&height=904)
 - user:
    each user can have multiple projects (via user-project table). and is defined by: [a username, a unique tag, account creation date, password hash, password salt, email, and a boolean to know if the user is premium]
 - project:
