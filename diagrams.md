@@ -28,6 +28,6 @@ components used by multiple pages are stored outside of the pages folders (like 
 
 user actions is always present (sometimes hidden) it handles all query related to user account.
 
-![image](https://cdn.discordapp.com/attachments/1081507557023170620/1085629659401703544/image.png)
+![image](https://cdn.discordapp.com/attachments/1081507557023170620/1085880899779952711/image.png)
 
-style.scss contains all color variables of the website
+style.scss contains all colors and variables of the website. each **page** component has a script launch on load for removing other pages (it is the page loading system)
