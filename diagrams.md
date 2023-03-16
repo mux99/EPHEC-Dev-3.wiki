@@ -1,11 +1,10 @@
 ## Project architecture diagram
 ![](https://cdn.discordapp.com/attachments/1072259094079090728/1083340451710517258/image.png)
-The architecture has three main components, the frontend, the backend, and the database.
-The frontend component consists of a web browser that communicates with the backend via HTTP requests. The backend is composed of an application server that receives the HTTP requests from the frontend and communicates with the database to retrieve and store data. The backend is responsible for processing the HTTP requests and generating HTTP responses that are sent back to the frontend.
+Based on the architecture diagram, the text explains how client requests are processed, from the user's action to the effect of that action on the web page, passing through the different elements of the backend.
 
-The database stores all the data required for the project. It is accessed by the backend to store or retrieve data. The frontend does not communicate directly with the database but only sends requests to the backend to perform these operations.
+When a user performs an action on the web page, such as clicking on a button or submitting a form, the frontend sends an API request to the backend. The backend, built using the Ruby on Rails framework, processes the request and communicates with the database to retrieve or store data as needed. Once the data is processed, the backend sends the requested data back to the frontend in JSON format, which the Angular framework uses to update the web page with the new information.
 
-Overall, this architecture ensures that the frontend, backend, and database are all decoupled from each other, which makes the project easier to develop and maintain.
+By separating the frontend, backend, and database, this architecture allows for efficient and independent development and maintenance of each component. This allows for better scalability and easier updates and modifications to the project as needed.
 ## Database diagram
 ![](https://cdn.discordapp.com/attachments/1072259094079090728/1083332716038201344/image.png)
 ## ANGULAR structure
