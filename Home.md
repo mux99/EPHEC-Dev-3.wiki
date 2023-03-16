@@ -53,10 +53,16 @@ The last reason being that the other backend frameworks did not suit us.
 
 
 
-For the frontend, angular was our choice for two reasons.
-Firstly is that it is the most used in the professional environment and provides us with reliability and documentation.
-Vue js was a possibility but has a smaller community than react and angular.
-Secondly, react being a library involving a certain weight on the client side. This would be an issue since we need to manage a lot of data on the client side. It's why Angular was the best choice for us.
+For our frontend, we chose to use Angular as our primary framework. There were two main reasons for this decision. Firstly, Angular is the most widely used frontend framework in the professional environment. This means that it has a large community of developers and provides us with reliable documentation and resources.
+
+Although Vue.js was considered as an alternative, it has a smaller community than both React and Angular. This made Angular a more attractive option due to its larger support community and documentation.
+
+Secondly, we needed to manage a significant amount of data on the client-side, and this required a framework that could handle scalability and performance. While React is a popular choice for building user interfaces, it involves a certain weight on the client-side, which can impact performance. As a result, we opted for Angular as it provides better performance for big jobs and can handle scalability effectively.
+
+Additionally, Angular is often updated, which means that it is likely to have fewer bugs and security issues. However, we are aware that there can be issues with migrating from older versions of Angular to newer ones, which could cause problems for our project in the future. But we have considered this and believe that we can manage the migration process effectively, so this should not pose a problem for us.
+
+In summary, we chose Angular as our frontend framework due to its reliability, documentation, large community of developers, and its ability to handle scalability and performance effectively. We are confident that we made the right decision for our project and look forward to seeing the results.
+
 
 For the database, we chose PostgreSQL because it is free, open source and has a lot more features than other relational databases. Features like being able to store JSON and generating UUIDs are essential for us. On top of that it's very extensible which may be useful in the future if all the features PostgreSQL offers aren't enough.
 
