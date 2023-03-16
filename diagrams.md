@@ -31,7 +31,7 @@ user actions is always present (sometimes hidden) it handles all query related t
 style.scss contains all colors and variables of the website. each **page** component has a script launch on load for removing other pages (it is the page loading system)
 
 ## RAILS structure
-![image](https://user-images.githubusercontent.com/44191284/225600247-3c717ba9-2a4c-4c37-bf14-cb6aa0ae664b.png)
+![image](https://user-images.githubusercontent.com/44191284/225600247-3c717ba9-2a4c-4c37-bf14-cb6aa0ae664b.png)  
 we use the default structure of rails.
 with the following gems:
 - rack-cors: handles request from multiple origins
