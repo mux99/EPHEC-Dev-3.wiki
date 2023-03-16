@@ -19,8 +19,6 @@ the angular front end has three types of interactions with the rails backend:
 
 
 ## ANGULAR structure
-may change in the future*
-
 in one module:
 all pages are as components ending in "page"
 they each have their own folder. inside of witch is located the components use by that page (each in their sub folder)
@@ -31,3 +29,11 @@ user actions is always present (sometimes hidden) it handles all query related t
 ![image](https://cdn.discordapp.com/attachments/1081507557023170620/1085880899779952711/image.png)
 
 style.scss contains all colors and variables of the website. each **page** component has a script launch on load for removing other pages (it is the page loading system)
+
+## RAILS structure
+![image](https://user-images.githubusercontent.com/44191284/225600247-3c717ba9-2a4c-4c37-bf14-cb6aa0ae664b.png)
+we use the default structure of rails.
+with the following gems:
+- rack-cors: handles request from multiple origins
+- bcrypt: handles the password encryption
+- pg: handles the comunication with postgre
