@@ -9,7 +9,13 @@ the angular front end has three types of interactions with the rails backend:
 ## Database diagram
 ![](https://cdn.discordapp.com/attachments/1072259094079090728/1083332716038201344/image.png)
 - user:
-   each user can have multiple projects (via user-project table). and is defined by: [a username, a unique tag, account creation date, password hash, password salt, email, ]
+   each user can have multiple projects (via user-project table). and is defined by: [a username, a unique tag, account creation date, password hash, password salt, email, and a boolean to know if the user is premium]
+- project:
+   a project can belong to multiple users and can have multiple timelines (via project-timeline- table) and images. it is defined by: [ a name, a description, a json (see json section), an owner]
+- timeline:
+   a timeline can only belong to one project and is defined by: [ a name, a description, a json (see json), a starting date and an end date (year)]
+- images:
+   images can only be accesed by the project owning it. it is defined by: [ the binary of the image, the project owning it, a boolean true if the image serve as cover for the project] one image per project can be set as cover. 
 
 
 ## ANGULAR structure
