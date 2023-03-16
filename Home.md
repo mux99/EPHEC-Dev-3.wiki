@@ -36,7 +36,8 @@ TimeWeaver is more user-friendly and ergonomics than alternatives.
 * Frontend: Angular
 * Database: PostgreSQL
 
-### Chosen Technologies justification
+## Chosen Technologies justification
+### Back-end
 we chose ruby ​​on rails as a frameork for the backend because it seems the most optimized for rapid development and is an asset for building a scalable application. In addition, Rails has a large community of active developers which means that a lot of resources are available.
 The last reason being that the other backend frameworks did not suit us.  
 * Firstly, Django. Our backend is going to work like an API, which is a role Rails fulfills perfectly because of its built in multi-threading, caching, security, generators and plugins, unlike Django, which is not designed for that at all and hard to setup as such.
@@ -44,7 +45,7 @@ The last reason being that the other backend frameworks did not suit us.
 * Flask was also an option but it's also very minimal like ExpressJS, so we discarded it for similar reasons.  
 * The last main option we had was Spring Boot. It is much faster and scalable than Rails and also safer due to Java being a statically typed language. However, it has a lot more libraries included out of the box, making it a lot heavier than Rails. And also doesn't have tools for database migration or backwards compatibility with previous Spring versions, both of which are handled by Rails out of the box.
 
-
+### Front-end
 |Framework|advantages|disadvantages|
 |---|---|---|
 |Angular| scalability - detailed documentation - uses the MVVM pattern - often updated - Angular integrates seamlessly with other libraries|issues with migrations from older versions to newer ones - performance for big jobs|
@@ -63,7 +64,7 @@ Additionally, Angular is often updated, which means that it is likely to have fe
 
 In summary, we chose Angular as our frontend framework due to its reliability, documentation, large community of developers, and its ability to handle scalability and performance effectively. We are confident that we made the right decision for our project and look forward to seeing the results.
 
-
+### Database
 For the database, we chose PostgreSQL because it is free, open source and has a lot more features than other relational databases. Features like being able to store JSON and generating UUIDs are essential for us. On top of that it's very extensible which may be useful in the future if all the features PostgreSQL offers aren't enough.
 
 
