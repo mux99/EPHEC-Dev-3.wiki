@@ -100,7 +100,7 @@ Content-Type: application/json
 ```
 GET /api/projects/:id
 ```
-Returns a project from a given uuid. Id can be retrieved from the `/api/user_projects`
+Returns a project from a given uuid. Id can be retrieved from the `/api/user_projects` endpoint.
 
 Example response:
 ```
