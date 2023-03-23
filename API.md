@@ -41,9 +41,9 @@ Content-Type: application/json
 ```
 
 ```
-PUT /api/user
+PUT /api/me
 ```
-Updates a user's name or password. Returns an error if the user does not exist.  
+Updates current user's name or password. Returns an error if the user does not exist.  
 Takes 3 parameters, all optional:
 - e *string*: email address
 - n *string*: new username
@@ -51,9 +51,9 @@ Takes 3 parameters, all optional:
 - p *string*: new password
 
 ```
-DELETE /api/user
+DELETE /api/me
 ```
-Deletes a user.  
+Deletes the current user.  
 Takes one parameter:  
 - e *string*: email address, required
 
