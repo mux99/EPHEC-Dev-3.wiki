@@ -64,14 +64,14 @@ Additionally, Angular is often updated, which means that it is likely to have fe
 
 In summary, we chose Angular as our frontend framework due to its reliability, documentation, large community of developers, and its ability to handle scalability and performance effectively. We are confident that we made the right decision for our project and look forward to seeing the results.
 
+### Database
+For the database, we chose PostgreSQL because it is free, open source and has a lot more features than other relational databases. Features like being able to store JSON and generating UUIDs are essential for us. On top of that it's very extensible which may be useful in the future if all the features PostgreSQL offers aren't enough.
+
 # Application users
 * **Visitor** : An average person browsing our site without being logged in.
 * **Member**: A person who has already created an account and is logged in with it.
 * **Project owner**: the person who created a project, differs only in limited ways
 * **Premium user**: A user who has paid for the premium version of the application to have additional features.
-
-### Database
-For the database, we chose PostgreSQL because it is free, open source and has a lot more features than other relational databases. Features like being able to store JSON and generating UUIDs are essential for us. On top of that it's very extensible which may be useful in the future if all the features PostgreSQL offers aren't enough.
 
 
 # Project Websites
