@@ -1,6 +1,6 @@
 # Users endpoints
 ```
-GET /api/user
+POST /api/login
 ```
 Authenticate a user, returns a JSON object with a property `check` that equals true and a session key if the authentication was successful, the property `check` with the value false if the authentication wasn't successful.  
 Takes 2 parameters, both required:
