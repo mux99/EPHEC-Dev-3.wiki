@@ -3,9 +3,10 @@
 POST /api/login
 ```
 Authenticate a user, returns a JSON object with a property `check` that equals true and a session key if the authentication was successful, the property `check` with the value false if the authentication wasn't successful.  
-Takes 2 parameters, both required:
+Takes 2 parameters, both required:  
 - e *string*: email address of the account
-- p *string*: password
+- p *string*: password  
+
 Example response:
 ```
 HTTP/1.0 200 OK
@@ -26,7 +27,8 @@ Creates a new user. Return a session key if the user was created successfully, a
 Takes 3 parameters, all required:
 - e *string*: email address
 - n *string*: username
-- p *string*: password
+- p *string*: password  
+
 Example response:
 ```
 HTTP/1.0 200 OK
@@ -52,38 +54,15 @@ Takes 3 parameters, all optional:
 DELETE /api/user
 ```
 Deletes a user.  
-Takes one parameter:
-- e *string*: email address, required
-
-```
-GET /api/premium_user
-```
-Returns true if the user is premium, false if not.
-Takes one parameter:
-- e *string*: email address, required
-
-Example response:
-```
-HTTP/1.0 200 OK
-Content-Type: application/json
-{
-    "premium": false
-}
-```
-
-```
-PUT /api/premium_user
-```
-Changes the premium status of a user.  
-Takes one parameter:
+Takes one parameter:  
 - e *string*: email address, required
 
 ```
 GET /api/user_projects
 ```
-Get all the projects of a user
+Get all the projects of a user  
 Takes one parameter:
-- e *string*: email address, required
+- e *string*: email address, required  
 
 Example response:
 ```
@@ -100,7 +79,7 @@ Content-Type: application/json
 ```
 GET /api/projects/:id
 ```
-Returns a project from a given uuid. Id can be retrieved from the `/api/user_projects` endpoint.
+Returns a project from a given uuid. Id can be retrieved from the `/api/user_projects` endpoint.  
 
 Example response:
 ```
@@ -124,7 +103,7 @@ Takes 4 parameters:
 - v *bool*: visibility of the project, optional, default: false (= private)
 
 ```
-PUT /api/projects/:id
+PUT /api/projects/:uuid
 ```
 Updates a project from a uuid.  
 Takes 3 parameters, all optional:
@@ -133,14 +112,14 @@ Takes 3 parameters, all optional:
 - v *bool*: visibility of the project (false for private, true for public)
 
 ```
-PUT /api/projects/:id/user
+PUT /api/projects/:uuid/user
 ```
 Adds a user to a project.  
 Takes one parameter:
 - e *string*: email address of the user to add
 
 ```
-DELETE /api/projects/:id/user
+DELETE /api/projects/:uuid/user
 ```
 Removes a user from a project.  
 Takes one parameter:
