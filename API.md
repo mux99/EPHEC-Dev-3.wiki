@@ -93,7 +93,7 @@ Content-Type: application/json
 ```
 
 ```
-POST /api/project
+POST /api/projects
 ```
 Creates a new project.  
 Takes 4 parameters:
