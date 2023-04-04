@@ -77,6 +77,25 @@ Content-Type: application/json
 
 # Projects endpoints
 ```
+GET /api/projects
+```
+Returns all the public projects, each key corresponds to the id of the project with some of its data as value.
+
+Example response:
+```
+HTTP/1.0 200 OK
+Content-Type: application/json
+{
+  "85d8316a-931d-48b4-8a93-fda8245c4009": {
+      "name": "example",
+      "description": "example project",
+      "owner": "edf45748-7e35-4d49-8bac-575fa369c7a5",
+      "img": "https://mario.wiki.gallery/images/thumb/c/ca/Attacky_Sack.png/200px-Attacky_Sack.png"
+   },
+   ...
+}
+```
+```
 GET /api/projects/:id
 ```
 Returns a project from a given uuid. Id can be retrieved from the `/api/user_projects` endpoint.  
