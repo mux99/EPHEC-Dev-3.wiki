@@ -18,8 +18,6 @@ Content-Type: application/json
 }
 ```
 
-
-
 ### `POST /api/user`
 Creates a new user. Return a session key if the user was created successfully, an error message if not.  
 Takes 3 parameters, all required:
@@ -67,6 +65,8 @@ Content-Type: application/json
 }
 ```
 
+
+
 # Projects endpoints
 ### `GET /api/projects`
 Returns all the public projects, each key corresponds to the id of the project with some of its data as value.
@@ -79,7 +79,8 @@ Content-Type: application/json
   "85d8316a-931d-48b4-8a93-fda8245c4009": {
       "name": "example",
       "description": "example project",
-      "owner": "edf45748-7e35-4d49-8bac-575fa369c7a5",
+      "owner": "billy",
+      "tag": "0000",
       "img": "https://mario.wiki.gallery/images/thumb/c/ca/Attacky_Sack.png/200px-Attacky_Sack.png"
    },
    ...
@@ -94,9 +95,24 @@ Example response:
 HTTP/1.0 200 OK
 Content-Type: application/json
 {
-    "timelines": [TBD]
-    "name": "Morrowind"
-    "description": "Timelines of Morrowind's main storyline"
+    "name": "Morrowind",
+    "description": "Timelines of Morrowind's main storyline",
+    "text": "long text descibing project",
+    "image": "url of image",
+    "timelines: [{
+        "title":,
+        "desc":,
+        "periods": [{
+            "name":,
+            "color":,
+            "pos":
+        },...]
+    },...],
+    "events": [{
+        "title":,
+        "description":,
+        "image":
+    },...]
 }
 ```
 
