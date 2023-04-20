@@ -16,11 +16,13 @@
 ## _April 8, 2023_:
 **test:**
 - we show the curent state of the website to the client to validate the ux and general design, as well as informations displayed on the diferent pages.
-- we show the client the new json structure for approval 
+- we show the client the new json structure for approval
+- we made a timeline based on one of the creative projects of the client to test the différent elements of the project
 
 **feedback:**
 - the client wants a new color chart
 - the client is satisfied with the current disposition of informations throughout the pages
 - the client is realy pleased by the solution to navigating the timeline
 - the client has nothing against the new json scheme
+- the client want the different elements of the top bar to be better aligned
   
