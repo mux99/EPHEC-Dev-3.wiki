@@ -6,6 +6,14 @@ the angular front end has three types of interactions with the rails backend:
 - the API request for the public infos (public projects and so on)
 - the rails back end stores all infos in the DB (see diagram below)
 
+a client action in going as follows:
+- when some actions are performed on the front end ex: edit end save a project description
+- the front end send a http querry of type POST, GET, PUT or DELETE to the back end
+- the back end will querry the database depending on the request received
+- the database is updated if needed.
+
+some querry need some additional prossesing like joining multiple things in one json and inversely modifying the database from partial new information. 
+
 ## Database diagram
 ![](https://media.discordapp.net/attachments/1081507557023170620/1085874347547295895/image.png?width=1270&height=904)
 - user:
