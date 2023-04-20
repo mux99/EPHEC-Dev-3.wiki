@@ -86,5 +86,3 @@ For the database, we chose PostgreSQL because it is free, open source and has a 
 * [Time Manager](https://app.clockify.me/projects/63e0f196e057bd20326b5047/edit)
 * [Trace file](https://url_to_fill)
 * [API documentation](https://url_to_fill)
-
-# bibliography
