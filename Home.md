@@ -85,6 +85,11 @@ Regarding the tools used to develop the application, we use [Visual studio code 
 As requested, to manage user stories, we use trellow. And finally, different resource sites are employed by the members of the group.
 
 ## Git utilisation
+Our group uses Git to manage the versions of our project. We use GitHub to host our repository and facilitate collaboration between team members. To ensure a consistent development process and avoid merge conflicts, we adopted the Git Flow workflow.
+
+Our Git Flow workflow is structured in three main branches: main, WEB and BACKEND.
+
+In summary, our Git Flow workflow allows us to work efficiently on our project while ensuring the quality and stability of our code.
 
 # Project Websites
 
