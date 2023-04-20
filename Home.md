@@ -73,6 +73,8 @@ For the database, we chose PostgreSQL because it is free, open source and has a 
 * **Project owner**: the person who created a project, differs only in limited ways
 * **Premium user**: A user who has paid for the premium version of the application to have additional features.
 
+# group organization
+Jonas is responsible for managing customer interactions through Discord discussions, and meetings are organized between the customer and the team. These meetings are scheduled after major developments in the application, as the client is not always available. Therefore, it's important to maximize the value of each interview. Although work sessions are not structured, the team regularly sees each other at school, which provides an opportunity to track progress on the project.
 
 # Project Websites
 
@@ -86,3 +88,5 @@ For the database, we chose PostgreSQL because it is free, open source and has a 
 * [Time Manager](https://app.clockify.me/projects/63e0f196e057bd20326b5047/edit)
 * [Trace file](https://url_to_fill)
 * [API documentation](https://url_to_fill)
+
+# Bibliography
