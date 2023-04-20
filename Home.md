@@ -102,4 +102,3 @@ As requested, to manage user stories, we use trellow. And finally, different res
 * [Angular wesbite](https://material.angular.io/)
 * [Differents stackoverflow articles ](https://stackoverflow.com/)
 * [Angular course ](https://www.udemy.com/course/angular-for-beginners-course/?ranMID=39197&ranEAID=JVFxdTr9V80&ranSiteID=JVFxdTr9V80-sO5qoz7.8XWsAPax_B93.w&LSNPUBID=JVFxdTr9V80&utm_source=aff-campaign&utm_medium=udemyads)
-* 
