@@ -76,6 +76,8 @@ For the database, we chose PostgreSQL because it is free, open source and has a 
 # group organization
 Jonas is responsible for managing customer interactions through Discord discussions, and meetings are organized between the customer and the team. These meetings are scheduled after major developments in the application, as the client is not always available. Therefore, it's important to maximize the value of each interview. Although work sessions are not structured, the team regularly sees each other at school, which provides an opportunity to track progress on the project.
 
+we use a Discord server to plan our meetings and talk about the project globally. We can share different files and make meetings. We also use this as support between the members of the group to present the problems encountered during the development of the application.
+
 # Project Websites
 
 * [project website](https://url_to_fill)
