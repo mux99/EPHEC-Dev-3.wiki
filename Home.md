@@ -90,3 +90,8 @@ Jonas is responsible for managing customer interactions through Discord discussi
 * [API documentation](https://url_to_fill)
 
 # Bibliography
+* [Free collection of CSS3/HTML snippets](https://littlesnippets.net/)
+* [SVG repo for icon's website](https://www.svgrepo.com/)
+* [Init and help for Ruby on Rails](https://guides.rubyonrails.org/getting_started.html)
+* [Angular wesbite](https://material.angular.io/)
+* 
