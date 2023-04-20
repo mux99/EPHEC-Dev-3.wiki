@@ -75,9 +75,9 @@ For the database, we chose PostgreSQL because it is free, open source and has a 
 
 # group organization
 ## group and client communication
-Jonas is responsible for managing customer interactions through Discord discussions, and meetings are organized between the customer and the team. These meetings are scheduled after major developments in the application, as the client is not always available. Therefore, it's important to maximize the value of each interview. Although work sessions are not structured, the team regularly sees each other at school, which provides an opportunity to track progress on the project.
+Jonas is responsible for managing customer interactions through Discord discussions, and meetings are organized between the customer and the team. These meetings are scheduled after major developments in the application, as the client is not always available. Therefore, it's important to maximize the value of each interview. Work sessions are not structured, the group is in almost constant communication to a discrod server wich allows all the members to stay informed of who is doing what and of the different elements that needs to be done. More formal meetings are oganised every thursdays between 8:30 am and 10:30 am. During those meetings the team reflects on the organisation of the group and the project as well as its progression. Notes of the meeting are kept in the discord server. The team holds a IRL group work session every thursday between 10:45 am and 12:45 am during those sessions the group starts putting in place the solution brought up during the weekly meeting.
 
-## group utils for communication
+## group tools for communication
 we use a Discord server to plan our meetings and talk about the project globally. We can share different files and make meetings. We also use this as support between the members of the group to present the problems encountered during the development of the application.
 
 ## Dev utils
