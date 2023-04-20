@@ -74,13 +74,17 @@ For the database, we chose PostgreSQL because it is free, open source and has a 
 * **Premium user**: A user who has paid for the premium version of the application to have additional features.
 
 # group organization
+## group and client communication
 Jonas is responsible for managing customer interactions through Discord discussions, and meetings are organized between the customer and the team. These meetings are scheduled after major developments in the application, as the client is not always available. Therefore, it's important to maximize the value of each interview. Although work sessions are not structured, the team regularly sees each other at school, which provides an opportunity to track progress on the project.
 
+## group utils for communication
 we use a Discord server to plan our meetings and talk about the project globally. We can share different files and make meetings. We also use this as support between the members of the group to present the problems encountered during the development of the application.
 
+## Dev utils
 Regarding the tools used to develop the application, we use [Visual studio code ](https://code.visualstudio.com/). To manage the push/pull of the project some people in the group use Github desktop and others gitkraken.
 As requested, to manage user stories, we use trellow. And finally, different resource sites are employed by the members of the group.
 
+## Git utilisation
 
 # Project Websites
 
