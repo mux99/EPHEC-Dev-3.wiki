@@ -78,6 +78,10 @@ Jonas is responsible for managing customer interactions through Discord discussi
 
 we use a Discord server to plan our meetings and talk about the project globally. We can share different files and make meetings. We also use this as support between the members of the group to present the problems encountered during the development of the application.
 
+Regarding the tools used to develop the application, we use [Visual studio code ](https://code.visualstudio.com/). To manage the push/pull of the project some people in the group use Github desktop and others gitkraken.
+As requested, to manage user stories, we use trellow. And finally, different resource sites are employed by the members of the group.
+
+
 # Project Websites
 
 * [project website](https://url_to_fill)
