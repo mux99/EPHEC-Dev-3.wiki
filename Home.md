@@ -87,7 +87,11 @@ As requested, to manage user stories, we use trellow. And finally, different res
 ## Git utilisation
 Our group uses Git to manage the versions of our project. We use GitHub to host our repository and facilitate collaboration between team members. To ensure a consistent development process and avoid merge conflicts, we adopted the Git Flow workflow.
 
-Our Git Flow workflow is structured in three main branches: main, WEB and BACKEND.
+Our Git Flow workflow is structured in three main branches: `main`, `WEB`, `BACKEND` and `DEV`.
+
+The WEB branch, also known as the "FRONTEND" branch, houses the latest version of the frontend work done on Angular. Meanwhile, the BACKEND branch contains the most recent version of the backend work carried out on Ruby on Rails, as its name implies.
+
+The DEV branch serves as a merging ground for completed features, allowing developers to integrate their work into the main codebase.
 
 In summary, our Git Flow workflow allows us to work efficiently on our project while ensuring the quality and stability of our code.
 
