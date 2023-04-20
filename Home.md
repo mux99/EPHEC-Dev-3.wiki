@@ -32,9 +32,9 @@ TimeWeaver is more user-friendly and ergonomics than alternatives.
 # Chosen Technologies
 
 ### Technologies list
-* Backend: Ruby on Rails
-* Frontend: Angular
-* Database: PostgreSQL
+* Backend: `Ruby on Rails`
+* Frontend: `Angular`
+* Database: `PostgreSQL`
 
 ## Chosen Technologies justification
 ### Back-end
@@ -68,10 +68,10 @@ In summary, we chose Angular as our frontend framework due to its reliability, d
 For the database, we chose PostgreSQL because it is free, open source and has a lot more features than other relational databases. Features like being able to store JSON and generating UUIDs are essential for us. On top of that it's very extensible which may be useful in the future if all the features PostgreSQL offers aren't enough.
 
 # Application users
-* **Visitor** : An average person browsing our site without being logged in.
-* **Member**: A person who has already created an account and is logged in with it.
-* **Project owner**: the person who created a project, differs only in limited ways
-* **Premium user**: A user who has paid for the premium version of the application to have additional features.
+* `Visitor` : An average person browsing our site without being logged in.
+* `Member`: A person who has already created an account and is logged in with it.
+* `Project owner`: the person who created a project, differs only in limited ways
+* `Premium user`: A user who has paid for the premium version of the application to have additional features.
 
 # group organization
 ## group and client communication
