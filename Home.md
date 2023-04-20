@@ -80,20 +80,20 @@ Jonas is responsible for managing customer interactions through Discord discussi
 ## group tools for communication
 Work sessions are not structured, the group is in almost constant communication to a discrod server wich allows all the members to stay informed of who is doing what and of the different elements that needs to be done. The discord server allows a fluid communication and an easy way to share files and resources. It also allows to organise semi-spontaneaous voice calls for matters that requires it. More formal meetings are oganised every thursdays between 8:30 am and 10:30 am. During those meetings the team reflects on the organisation of the group and the project as well as its progression. Notes of the meeting are kept in the discord server. The team holds a IRL group work session every thursday between 10:45 am and 12:45 am during those sessions the group starts putting in place the solution brought up during the weekly meeting.
 
-## Dev utils
+## Dev tools
 Regarding the tools used to develop the application, we use [Visual studio code ](https://code.visualstudio.com/). To manage the push/pull of the project some people in the group use Github desktop and others gitkraken.
 As requested, to manage user stories, we use trellow. And finally, different resource sites are employed by the members of the group.
 
 ## Git utilisation
 Our group uses Git to manage the versions of our project. We use GitHub to host our repository and facilitate collaboration between team members. To ensure a consistent development process and avoid merge conflicts, we adopted the Git Flow workflow.
 
-Our Git Flow workflow is structured in three main branches: `main`, `WEB`, `BACKEND` and `DEV`.
+We have a small team, and the different functionalities of our application are not individualy significant enough to require their own brach. Therefore, we decided to structure our Git Workflow in four branches : 'main', 'DEV', 'BACKEND' and 'FRONTEND'
 
-The WEB branch, also known as the "FRONTEND" branch, houses the latest version of the frontend work done on Angular. Meanwhile, the BACKEND branch contains the most recent version of the backend work carried out on Ruby on Rails, as its name implies.
+The FRONTEND branch, houses the latest version of the frontend work done on Angular. Meanwhile, the BACKEND branch contains the most recent version of the backend work carried out on Ruby on Rails, as its name implies.
 
-The DEV branch serves as a merging ground for completed features, allowing developers to integrate their work into the main codebase.
+The DEV branch serves as a merging ground for completed features, allowing developers to fix potential problems and to develop a stable version of the app before integreating it to the main branch.
 
-In summary, our Git Flow workflow allows us to work efficiently on our project while ensuring the quality and stability of our code.
+In summary, our Git Flow workflow is minimal enough to allow us to work efficiently on our project without losing time merging together small functionalities. And it's still complete and precise enough to stay organise and ensuring the quality and stability of our code.
 
 # Project Websites
 
