@@ -12,3 +12,15 @@
 - client is mostly satified with design, and ok with current colors.
 - different design for small project card image widening of hover and vertical split in stead of horizontal
 - user stories are good no notes for the moment
+
+## _April 8, 2023_:
+**test:**
+- we show the curent state of the website to the client to validate the ux and general design, as well as informations displayed on the diferent pages.
+- we show the client the new json structure for approval 
+
+**feedback:**
+- the client wants a new color chart
+- the client is satisfied with the current disposition of informations throughout the pages
+- the client is realy pleased by the solution to navigating the timeline
+- the client has nothing against the new json scheme
+  
