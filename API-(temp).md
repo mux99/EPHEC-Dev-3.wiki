@@ -49,25 +49,58 @@ in the token column, `~` mean that the action can only be performed without toke
     "description": "The best region of tamriel",
     "text": "",
     "image": "http://1.bp.blogspot.com/-I23YW0PXfks/TtRAsKkGMCI/AAAAAAAABGs/nazM_vAPbtA/s320/Morrowind2010-03-1820-18-53-87.jpg",
-    "timelines: [{
-        "title": "first era",
-        "desc": "the interesting part",
-        "periods": [{
-            "name": "random war",
-            "color": "#353539",
-            "start": "1352/2/21",
-            "end": "1352/7/18"
-        },...]
-    },...],
+    "timelines: [
+        {
+            "title": "first era",
+            "description": "the interesting part",
+            "periods": [
+                {
+                    "name": "random war",
+                    "color": "#353539",
+                    "offset": "10",
+                    "length": "34"
+                },...
+            ]
+        },...
+    ],
     "events": [
         {
             "ID" : "85d8316a-931d-48b4-8a93-fda8245c4009",
-            "timelines" : ["85d8316a-931d-48b4-8a93-fda8245c4009",...],
+            "timelines" : ["85d8316a-931d-48b4-8a93-fda8245c4009", ...],
             "title" : "some king's death",
             "description" : "yes he died on that day",
             "image" : "85d8316a-931d-48b4-8a93-fda8245c4009",
             "date": "1352/5/12"
         }
+    ]
+}
+```
+### `GET /api/timelines/:id` json response
+```
+{
+    "ID" : "85d8316a-931d-48b4-8a93-fda8245c4009",
+    "title" : "Gumball",
+    "description" : "because why not",
+    "start" : "2011/5/3",
+    "stop": "2019/2/31",
+    "d_year": 265,
+    "d_month: [31, 30, ...],
+    "events" : [
+        {
+            "ID" : "85d8316a-931d-48b4-8a93-fda8245c4009",
+            "title" : "penny's death",
+            "description" : "she's not really dead anyway",
+            "image" : "85d8316a-931d-48b4-8a93-fda8245c4009",
+            "date": "2018/6/12"
+        }
+    ]
+    periods": [
+        {
+            "name": "random war",
+            "color": "#353539",
+            "offset": "10",
+            "length": "34"
+        },...
     ]
 }
 ```
