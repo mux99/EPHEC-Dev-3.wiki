@@ -78,8 +78,7 @@ in the token column, `~` mean that the action can only be performed without toke
 ### `GET /api/timelines/:id` json response
 ```
 {
-    "ID" : "85d8316a-931d-48b4-8a93-fda8245c4009",
-    "title" : "Gumball",
+    "name" : "Gumball",
     "description" : "because why not",
     "start" : "2011/5/3",
     "stop": "2019/2/31",
@@ -94,7 +93,7 @@ in the token column, `~` mean that the action can only be performed without toke
             "date": "2018/6/12"
         }
     ]
-    periods": [
+    "periods": [
         {
             "name": "random war",
             "color": "#353539",
