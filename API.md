@@ -5,28 +5,28 @@ in the token column, `~` mean that the action can only be performed without toke
 |Endpoint|Input|Output|Token?|Description|
 | --- | --- | --- | --- | --- |
 |`POST /api/user`|**e** *string*: email address <br>**n** *string*: username <br>**p** *string*: password| / | NO | Create a new user |
-|`POST /api/login`|e *string*: email address <br>p *string*: password|ckeck *boolean*: login succes<br>token *string*: session token<br>ttl *number*: token ttl in days| NO | login an existing user |
-|`GET /api/me`| / |email *string* <br>name *string* <br> tag *number* <br> created *string*| YES | Get a user's info |
-|`PUT /api/me`|e *string*: email address <br>n *string*: new username <br>op *string*: old password, required if updating the password <br>p *string*: new password | / | YES | Edit a user's info |
-|`GET /api/user_projects`| / | projects *json*: [see below] | YES | Get a users personal projects |
+|`POST /api/login`|**e** *string*: email address <br>**p** *string*: password|**ckeck** *boolean*: login succes<br>**token** *string*: session token<br>**ttl** *number*: token ttl in days| NO | login an existing user |
+|`GET /api/me`| / |**email** *string* <br>**name** *string* <br>**tag** *number* <br>**created** *string*| YES | Get a user's info |
+|`PUT /api/me`|**e** *string*: email address <br>**n** *string*: new username <br>**op** *string*: old password, required if updating the password <br>**p** *string*: new password | / | YES | Edit a user's info |
+|`GET /api/user_projects`| / | **projects** *json*: [see below] | YES | Get a users personal projects |
 
 ## Project specific endpoints
 |Endpoint|Input|Output|Token?|Description|
 | --- | --- | --- | --- | --- |
-|`GET /api/projects`| / | projects *json*: [see below] | NO | Get list of public projects |
+|`GET /api/projects`| / | **projects** *json*: [see below] | NO | Get list of public projects |
 |`POST /api/projects`| / | / | YES | Create a new project |
-|`GET /api/projects/:id`| / | project *json* [see below] | ~ | Get all info on a project|
+|`GET /api/projects/:id`| / | **project** *json* [see below] | ~ | Get all info on a project|
 |`DELETE /api/projects/:id`| / | / | YES | Delete a project |
-|`PUT /api/projects/:id`|n *string*: name of the project <br>d *string*: description of the project <br>v *boolean*: visibility of the project <br>j *json*: partial json of the changes| / | YES | Update a project|
-|`PUT /api/projects/:id/user`|e *string*: email address of the user to add| / | YES | Add contributor to project|
-|`DELETE /api/projects/:id/user`|e *string*: email address of the user to add| / | YES | Remove contributor form project|
+|`PUT /api/projects/:id`|**n** *string*: name of the project <br>**d** *string*: description of the project <br>**v** *boolean*: visibility of the project <br>**j** *json*: partial json of the changes| / | YES | Update a project|
+|`PUT /api/projects/:id/user`|**e** *string*: email address of the user to add| / | YES | Add contributor to project|
+|`DELETE /api/projects/:id/user`|**e** *string*: email address of the user to add| / | YES | Remove contributor form project|
 
 ## Timeline specific endpoints
 |Endpoint|Input|Output|Token?|Description|
 | --- | --- | --- | --- | --- |
 |`POST /api/timelines`| / | / | YES | Create a new timeline |
 |`GET /api/timelines/:id`| / | timeline *json*: [see below] | YES | Get all info on a timeline |
-|`PUT /api/timelines/:id`| n *string*: name of the timeline <br>d *string*: description of the timeline <br>s *date*: starting year of the timeline <br>e *date*: ending year of the timeline <br>j *json*: partial json of changes | / | YES | update a timeline |
+|`PUT /api/timelines/:id`| **n** *string*: name of the timeline <br>**d** *string*: description of the timeline <br>**s** *date*: starting year of the timeline <br>**e** *date*: ending year of the timeline <br>**j** *json*: partial json of changes | / | YES | update a timeline |
 |`DELETE /api/timelines/:id`| / | / | YES | delete a timeline |
 
 ### `GET /api/projects` & `GET /api/user_projects` json response
