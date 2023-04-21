@@ -18,6 +18,7 @@ If an input is marked `/` it means nothing is needed. if an output is marked `/`
         "owner": "flavershy",
         "tag": "1010",
         "img": "https://wallpaperset.com/w/full/3/0/7/531167.jpg"
-    }
+    },
+    ...
 }
 ```
