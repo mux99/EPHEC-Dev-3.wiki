@@ -12,13 +12,13 @@ If an input is marked `/` it means nothing is needed. if an output is marked `/`
 ## Project specific endpoints
 |Endpoint|Input|Output|Token?|Description|
 | --- | --- | --- | --- | --- |
-||||||
+|`GET /api/projects`| / | projects *json*: [see below] | NO ||
 ||||||
 ||||||
 ||||||
 ||||||
 
-### `GET /api/user_projects` json response
+### `GET /api/projects` & `GET /api/user_projects` json response
 ```
 {
     "85d8316a-931d-48b4-8a93-fda8245c4009" : {
