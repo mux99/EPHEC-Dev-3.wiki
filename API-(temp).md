@@ -16,9 +16,9 @@ in the token column, `~` mean that the action can only be performed without toke
 |`GET /api/projects`| / | projects *json*: [see below] | NO | Get list of public projects |
 |`POST /api/projects`| / | / | YES | Create a new project |
 |`GET /api/projects/:id`| / | project *json* [see below] | ~ | Get all info on a project|
-|`PUT /api/projects/:id`|| / | YES | Update a project|
-||||||
-||||||
+|`PUT /api/projects/:id`|n *string*: name of the project <br>d *string*: description of the project <br>v *boolean*: visibility of the project | / | YES | Update a project|
+|`PUT /api/projects/:id/user`|e *string*: email address of the user to add| / | YES | Add contributor to project|
+|`DELETE /api/projects/:id/user`|e *string*: email address of the user to add| / | YES | Remove contributor form project|
 
 ### `GET /api/projects` & `GET /api/user_projects` json response
 ```
