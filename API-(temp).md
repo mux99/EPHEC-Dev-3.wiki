@@ -1,4 +1,5 @@
 If an input is marked `/` it means nothing is needed. if an output is marked `/` it means you only get the response code
+in the token column, `~` mean that the action can only be performed without token on public projects 
 
 ## User specific endpoints
 |Endpoint|Input|Output|Token?|Description|
@@ -12,8 +13,9 @@ If an input is marked `/` it means nothing is needed. if an output is marked `/`
 ## Project specific endpoints
 |Endpoint|Input|Output|Token?|Description|
 | --- | --- | --- | --- | --- |
-|`GET /api/projects`| / | projects *json*: [see below] | NO ||
-||||||
+|`GET /api/projects`| / | projects *json*: [see below] | NO | Get list of public projects |
+|`POST /api/projects`| / | / | YES | Create a new project |
+|`GET /api/projects/:id`| / | project *json* [see below] | ~ | Get all info on a project|
 ||||||
 ||||||
 ||||||
@@ -30,4 +32,7 @@ If an input is marked `/` it means nothing is needed. if an output is marked `/`
     },
     ...
 }
+```
+### `GET /api/projects/:id` json response
+```
 ```
