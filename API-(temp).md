@@ -21,6 +21,14 @@ in the token column, `~` mean that the action can only be performed without toke
 |`PUT /api/projects/:id/user`|e *string*: email address of the user to add| / | YES | Add contributor to project|
 |`DELETE /api/projects/:id/user`|e *string*: email address of the user to add| / | YES | Remove contributor form project|
 
+## Timeline specific endpoints
+|Endpoint|Input|Output|Token?|Description|
+| --- | --- | --- | --- | --- |
+|`POST /api/timelines`| / | / | YES | Create a new timeline |
+|`GET /api/timelines/:id`| / | timeline *json*: [see below] | YES | Get all info on a timeline |
+|`PUT /api/timelines/:id`| n *string*: name of the timeline <br>d *string*: description of the timeline <br>s *date*: starting year of the timeline <br>e *date*: ending year of the timeline <br>j *json*: partial json of changes | / | YES | update a timeline |
+|`DELETE /api/timelines/:id`| / | / | YES | delete a timeline |
+
 ### `GET /api/projects` & `GET /api/user_projects` json response
 ```
 {
