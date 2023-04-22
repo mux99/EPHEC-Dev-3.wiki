@@ -1,12 +1,4 @@
 # all user stories: [trello](https://trello.com/b/1DLdRmif/us-client)
-
-## personal user stories
-### [Moers Simon](https://trello.com/c/bz7LYg5S/4-idea-example-of-possible-projects)
-### [Cruquenaire Achille](https://trello.com/c/dUBrtFpm/22-export-a-project)
-### [Gendebien Jonas](https://trello.com/c/6i3wkjcG/21-save-project-timeline-to-pdf)
-### [Dourov Maxime](https://trello.com/c/vwstuERu/7-customize-theme)
-
-
 <!-- #  User stories
 * [ As a visitor, I need to get an overview of the site, in order to demonstrate the usefulness of the platform](https://trello.com/c/bItM67DX/1-overview-of-website)
 * [ As a visitor, I need to the possibility of logging in, in order to to have access to my projects as a user](https://trello.com/c/HiZpUyC3/2-log-in)
