@@ -88,7 +88,7 @@ The way we attribute the different tasks are quite fluid, we are a small team an
 
 ## Dev tools
 Regarding the tools used to develop the application, we use [Visual studio code ](https://code.visualstudio.com/). To manage the push/pull of the project some people in the group use Github desktop and others gitkraken.
-As requested, to manage user stories, we use trellow. And finally, different resource sites are employed by the members of the group.
+As requested, to manage user stories, we use trello. And finally, different resource sites are employed by the members of the group.
 
 ## Git utilisation
 Our group uses Git to manage the versions of our project. We use GitHub to host our repository and facilitate collaboration between team members. To ensure a consistent development process and avoid merge conflicts, we adopted the Git Flow workflow.
