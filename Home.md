@@ -1,4 +1,4 @@
-# Dev Web - Groupe [7] - TimeWeaver
+# Dev Web - Group [7] - TimeWeaver
 
 
 ## Group Members
