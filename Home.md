@@ -10,6 +10,9 @@
 |Gendebien Jonas|jgendebien|[here](https://github.com/mux99/TimeWeaver/wiki/Demands-analysis#gendebien-jonas)|--TBD--|
 |Dourov Maxime|mux99|[here](https://github.com/mux99/TimeWeaver/wiki/Demands-analysis#gendebien-jonas)|--TBD--|
 
+[Task manager](https://trello.com/w/espacedetravailuser36449186/home)
+[Time Manager](https://app.clockify.me/projects/63e0f196e057bd20326b5047/edit)
+
 # Project Description
 ## Client
 Our client is a hobbyist who does world-buiding and rôleplaying he recently finished his studies and want to spend more time on his writing projects and optimize his aproach. He currently use Word, Exel and plain old paper to compile infomation about his world. given the fact that it is not practical for events and dates, he wants an application that can help manage his events in timelines grouped by projects.
@@ -97,19 +100,6 @@ The FRONTEND branch, houses the latest version of the frontend work done on Angu
 The DEV branch serves as a merging ground for completed features, allowing developers to fix potential problems and to develop a stable version of the app before integreating it to the main branch.
 
 In summary, our Git Flow workflow is minimal enough to allow us to work efficiently on our project without losing time merging together small functionalities. And it's still complete and precise enough to stay organise and ensuring the quality and stability of our code.
-
-# Project Websites
-
-* [project website](https://url_to_fill)
-* [Video presentation](https://url_to_fill)
-
-# Tools links
-
-
-* [Task manager](https://trello.com/w/espacedetravailuser36449186/home)
-* [Time Manager](https://app.clockify.me/projects/63e0f196e057bd20326b5047/edit)
-* [Trace file](https://url_to_fill)
-* [API documentation](https://url_to_fill)
 
 # Bibliography
 * [Free collection of CSS3/HTML snippets](https://littlesnippets.net/)
