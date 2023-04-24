@@ -12,7 +12,7 @@
 |Endpoint|Input|Output|Token?|Description|
 | --- | --- | --- | --- | --- |
 |`GET /api/projects`| / | **projects** *json*: [see below] | NO | Get list of public projects |
-|`POST /api/projects`| / | / | YES | Create a new project |
+|`POST /api/projects`| / | **id** *string*: the id of the project just created | YES | Create a new project |
 |`GET /api/projects/:id`| / | **project** *json* [see below] | ~ | Get all info on a project|
 |`DELETE /api/projects/:id`|**e** *string*: email address <br>**p** *string*: password| / | YES | Delete a project |
 |`PUT /api/projects/:id`|**n** *string*: name of the project <br>**d** *string*: description of the project <br>**v** *boolean*: visibility of the project <br>**j** *json*: partial json of the changes| / | YES | Update a project|
