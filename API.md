@@ -16,7 +16,7 @@
 |`POST /api/projects`| / | **id** *string*: the id of the project just created | YES | Create a new project |
 |`GET /api/projects/:id`| / | **project** *json* [see below] | ~ | Get all info on a project|
 |`DELETE /api/projects/:id`|**e** *string*: email address <br>**p** *string*: password| / | YES | Delete a project |
-|`PUT /api/projects/:id`|**n** *string*: name of the project <br>**d** *string*: description of the project <br>**v** *boolean*: visibility of the project <br>**j** *json*: partial json of the changes| / | YES | Update a project|
+|`PUT /api/projects/:id`|**n** *string*: name of the project <br>**d** *string*: description of the project <br>**v** *boolean*: visibility of the project <br>**t** *string*: text of the project| / | YES | Update a project|
 |`PUT /api/projects/:id/user`|**e** *string*: email address of the user to add| / | YES | Add contributor to project|
 |`DELETE /api/projects/:id/user`|**e** *string*: email address of the user to remove| / | YES | Remove contributor form project|
 
