@@ -45,32 +45,22 @@
 {
     "name": "Morrowind",
     "description": "The best region of tamriel",
-    "text": "",
+    "owner": "flavershy",
+    "tag": "1010",
     "image": "http://1.bp.blogspot.com/-I23YW0PXfks/TtRAsKkGMCI/AAAAAAAABGs/nazM_vAPbtA/s320/Morrowind2010-03-1820-18-53-87.jpg",
-    "timelines: [
-        {
-            "title": "first era",
-            "description": "the interesting part",
-            "periods": [
-                {
-                    "name": "random war",
-                    "color": "#353539",
-                    "offset": "10",
-                    "length": "34"
-                },...
-            ]
-        },...
-    ],
-    "events": [
-        {
-            "ID" : "85d8316a-931d-48b4-8a93-fda8245c4009",
-            "timelines" : ["85d8316a-931d-48b4-8a93-fda8245c4009", ...],
-            "title" : "some king's death",
-            "description" : "yes he died on that day",
-            "image" : "85d8316a-931d-48b4-8a93-fda8245c4009",
-            "date": "1352/5/12"
-        }
-    ]
+    "data": {
+        "text": "this is an amazing and in depth text describing this project in detail",
+        "events": [
+            {
+                "ID" : "85d8316a-931d-48b4-8a93-fda8245c4009",
+                "timelines" : ["85d8316a-931d-48b4-8a93-fda8245c4009", ...],
+                "title" : "some king's death",
+                "description" : "yes he died on that day",
+                "image" : "85d8316a-931d-48b4-8a93-fda8245c4009",
+                "date": "1352/5/12"
+            }
+        ]
+    }
 }
 ```
 ### `GET /api/timelines/:id` json response
