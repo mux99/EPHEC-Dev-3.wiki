@@ -5,10 +5,10 @@
 
 |Name|Github Username|Personal US described|Personal US implemented|
 |---|:---:|:---:|---|
-|Moers Simon|thePFLy|[here](https://github.com/mux99/TimeWeaver/wiki/Demands-analysis#moers-simon)|--TBD--|
-|Cruquenaire Achille|MIKObscura|[here](https://github.com/mux99/TimeWeaver/wiki/Demands-analysis#cruquenaire-achille)|--TBD--|
-|Gendebien Jonas|jgendebien|[here](https://github.com/mux99/TimeWeaver/wiki/Demands-analysis#gendebien-jonas)|--TBD--|
-|Dourov Maxime|mux99|[here](https://github.com/mux99/TimeWeaver/wiki/Demands-analysis#gendebien-jonas)|--TBD--|
+|Moers Simon|thePFLy|[here](https://trello.com/c/RrSCqphm/31-search-for-global-projects)|--TBD--|
+|Cruquenaire Achille|MIKObscura|[here](https://trello.com/c/dUBrtFpm/22-export-a-project-m)|--TBD--|
+|Gendebien Jonas|jgendebien|[here](https://trello.com/c/6i3wkjcG/21-save-project-timeline-to-pdf-xl)|--TBD--|
+|Dourov Maxime|mux99|[here](https://trello.com/c/vwstuERu/7-customize-theme-m)|--TBD--|
 
 [Trello](https://trello.com/b/1DLdRmif/us-client)  
 [Clockify](https://app.clockify.me/projects/63e0f196e057bd20326b5047/edit)
