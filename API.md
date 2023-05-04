@@ -5,7 +5,7 @@
 |`POST /api/login`|**e** *string*: email address <br>**p** *string*: password|**ckeck** *boolean*: login succes<br>**token** *string*: session token<br>**ttl** *number*: token ttl in days| NO | login an existing user |
 |`DELETE /api/login`| **a** *boolean*: true to remove all active sessions | / | YES | Log out of current or all sessions |
 |`GET /api/me`| / |**email** *string* <br>**name** *string* <br>**tag** *number* <br>**created** *string*| YES | Get a user's info |
-|`PUT /api/me`|**e** *string*: email address <br>**n** *string*: new username <br>**op** *string*: old password, required if updating the password <br>**p** *string*: new password | / | YES | Edit a user's info |
+|`PUT /api/me`|**e** *string*: email address <br>**n** *string*: new username <br>**op** *string*: old password, required if updating the password <br>**p** *string*: new password <br>**t** *json*: selected theme of user| / | YES | Edit a user's info |
 |`DELETE /api/me`|**e** *string*: email address <br>**p** *string*: password| / | YES | Remove a user completely |
 |`GET /api/user_projects`| / | **projects** *json*: [see below] | YES | Get a users personal projects |
 
