@@ -10,7 +10,7 @@
 |Gendebien Jonas|jgendebien|[here](https://github.com/mux99/TimeWeaver/wiki/Demands-analysis#gendebien-jonas)|--TBD--|
 |Dourov Maxime|mux99|[here](https://github.com/mux99/TimeWeaver/wiki/Demands-analysis#gendebien-jonas)|--TBD--|
 
-[Trello](https://trello.com/w/espacedetravailuser36449186/home)  
+[Trello](https://trello.com/invite/espacedetravailuser36449186/ATTIc00a47d7b6f3712272afeeecf7a3b2f5A78297A1)  
 [Clockify](https://app.clockify.me/projects/63e0f196e057bd20326b5047/edit)
 
 # Project Description
