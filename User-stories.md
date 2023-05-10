@@ -18,14 +18,14 @@ Finally, the implementation is ok and the customer is satisfied.
 ### 3. Bilan
 [Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
 
-## US perso [Dourov Maxime]
-### 1. Analyze personnal US
-* [lien vers la description de la US](https://url_to_fill/)
-* [lien vers le document excel de checklist sur Teams](https://url_to_fill/)
-### 2. Présentation de la US individuelle
-* [lien vers la vidéo de présentation sur Teams](https://url_to_fill/)
-### 3. Bilan
-[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
+## Personnal US [Dourov Maxime]
+### 1. Analysis
+* [un on trello](https://trello.com/c/vwstuERu/7-customize-theme-m)
+* [excel checklist](https://docs.google.com/spreadsheets/d/1snOAsjKi2hB7wMHG8XwJU61FvrjoUL72/edit?usp=sharing&ouid=110611364958487165644&rtpof=true&sd=true)
+### 2. Presentation
+* [video](https://url_to_fill/)
+### 3. Conclusion
+the implementation was easier and more straightforward than first imagined, they were some inconsistencies with the theme resistance and changes on logout and such events but it was fixed without too much trouble.
 
 ## US perso [Gendebien Jonas]
 ### 1. Analyze personnal US
