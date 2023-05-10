@@ -2,7 +2,7 @@
 ## US perso [Moers Simon]
 ### 1. Analyze personnal US
 * [US description trello](https://trello.com/c/RrSCqphm/31-search-for-global-projects)
-* [Excel checklist Teams](https://url_to_fill/)
+* [Excel checklist Teams](https://ephec.sharepoint.com/:x:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G07/_layouts/15/Doc.aspx?action=edit&sourcedoc=%7B5175d409-3b4b-432c-be8a-ef4dc7c9d89a%7D&wdOrigin=TEAMS-WEB.teamsSdk.openFilePreview&wdExp=TEAMS-CONTROL&web=1)
 ### 2. Présentation de la US individuelle
 * [lien vers la vidéo de présentation sur Teams](https://url_to_fill/)
 ### 3. Bilan
