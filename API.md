@@ -48,6 +48,7 @@
     "description": "The best region of tamriel",
     "owner": "flavershy",
     "tag": "1010",
+    "visible": True,
     "image": "http://1.bp.blogspot.com/-I23YW0PXfks/TtRAsKkGMCI/AAAAAAAABGs/nazM_vAPbtA/s320/Morrowind2010-03-1820-18-53-87.jpg",
     "text": "this is an amazing and in depth text describing this project in detail",
     "events": [
