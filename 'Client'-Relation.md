@@ -25,4 +25,22 @@
 - the client is realy pleased by the solution to navigating the timeline
 - the client has nothing against the new json scheme
 - the client want the different elements of the top bar to be better aligned
+
+## _May 7, 2023_:
+**test:**
+### user stories demo:
+* Search global projects as a visitor on landing page
+* Customize theme from profile page
+* Export a project from project page
+* Export a project to pdf
+
+### global upgrade:
+* New design
+* Modify projects
+* can navigate on timeline
+* Profile page of users
+* ...
+
+**feedback:**
+- 
   
