@@ -5,7 +5,7 @@
 
 |Name|Github Username|Personal US described|Personal US implemented|
 |---|:---:|:---:|---|
-|Moers Simon|thePFLy|[here](https://trello.com/c/RrSCqphm/31-search-for-global-projects)|---TBD---|
+|Moers Simon|thePFLy|[here](https://trello.com/c/RrSCqphm/31-search-for-global-projects)|[commit](https://github.com/mux99/TimeWeaver/commit/4f8d91b95d92d39498830d0a43bd5daa47f29e8b)|
 |Cruquenaire Achille|MIKObscura|[here](https://trello.com/c/dUBrtFpm/22-export-a-project-m)|--TBD--|
 |Gendebien Jonas|jgendebien|[here](https://trello.com/c/6i3wkjcG/21-save-project-timeline-to-pdf-xl)|--TBD--|
 |Dourov Maxime|mux99|[here](https://trello.com/c/vwstuERu/7-customize-theme-m)|[commit1](https://github.com/mux99/TimeWeaver/commit/4ec79bc9b3e222e80aed0a831d71bdfd4bc773ff) [commit2](https://github.com/mux99/TimeWeaver/commit/987bc88d76a497f8b6e390ec2ed1f7c5ba9efbba)|
