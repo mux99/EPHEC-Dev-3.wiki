@@ -7,6 +7,7 @@
 * [lien vers la vidéo de présentation sur Teams](https://url_to_fill/)
 ### 3. Bilan
 The realization of the US was not easy to implement due to the understanding of the backend which took time. Members of the group better understanding the backend explained to me the principle of this one which allowed me to do research in relation to rails and others.
+I first looked for different documentation about the ruby ​​language to improve my understanding of it. We work with postgresql which I already knew and so I didn't have to find out about it. Moreover Ruby uses this database in an optimal way which made my task easy.
 Finally, the implementation is ok and the customer is satisfied.
 
 ## US perso [Cruquenaire Achille]
