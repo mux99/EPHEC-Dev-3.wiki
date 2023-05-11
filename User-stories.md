@@ -12,12 +12,13 @@ Finally, the implementation is ok and the customer is satisfied.
 
 ## US perso [Cruquenaire Achille]
 ### 1. Analyze personnal US
-* [lien vers la description de la US](https://url_to_fill/)
-* [lien vers le document excel de checklist sur Teams](https://url_to_fill/)
+* [US on trello (import)](https://trello.com/c/9i5cTLhN/24-open-a-local-read-only-project-m)
+* [US on trello (export)](https://trello.com/c/dUBrtFpm/22-export-a-project-m)
+* [Excel checklist](https://ephec.sharepoint.com/:x:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G07/Documents%20partages/G07%20-%20Ligne%20du%20temps/vid%C3%A9os/Cruquenaire%20Achille/G7_Validation-USXX_Achille-CRUQUENAIRE_export_project.xlsx?d=w54747f44389c48ffab25a16bde2ac0f9&csf=1&web=1&e=pWtkhY)
 ### 2. Présentation de la US individuelle
 * [lien vers la vidéo de présentation sur Teams](https://url_to_fill/)
 ### 3. Bilan
-[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
+The implementation wasn't very difficult as far as the backend is concerned, the frontend was somewhat harder due to me not being very good with CSS and some quirks of JS causing a bit of trouble for implementing downloading and reading files but I managed to get passed those pretty quickly.
 
 ## Personnal US [Dourov Maxime]
 ### 1. Analysis
