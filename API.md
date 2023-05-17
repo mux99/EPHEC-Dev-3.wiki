@@ -87,7 +87,8 @@
             "name": "random war",
             "color": "#353539",
             "offset": "10",
-            "length": "34"
+            "start": "2018/6/12",
+            "end": "2018/6/12"
         },...
     ]
 }
