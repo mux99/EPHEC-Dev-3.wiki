@@ -1,10 +1,10 @@
-# Organisation du groupe
+# Group Organization
 
 [Présentation de la manière dont votre groupe s'organise : réunions, communications, planification...]
-# Ambiance dans le groupe
+# Group Atmosphere
 
 [Est-ce que tout se passe bien ? Quels problèmes avez-vous rencontrés ? Comment le avez-vous résolus ? Est-ce que tout le monde a l'impression que le groupe est suffisamment organisé ? Que les autres travaillent suffisamment ? Sinon, quelles solutions aimeriez-vous mettre en place ?]
-# Outils utilisés
+# Tools Used
 ## Git
 
 [Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ... A valider lors du cours de gestion de projet.]
@@ -19,6 +19,6 @@
 ## Autres outils
 
 [Quels autres outils ont été utilisés? Pourquoi?]
-# Qualité du code
+# Code Quality
 
 [Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]
