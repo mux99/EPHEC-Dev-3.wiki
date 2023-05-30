@@ -24,7 +24,7 @@
    - [Tools Used](#tools-used)
    - [Code Quality](#code-quality)
 7. [Personal User Stories](https://github.com/mux99/TimeWeaver/wiki/Personal-User-Stories)
-8. [Testing]([testing](https://github.com/mux99/TimeWeaver/wiki/Testing))
+8. [Testing](https://github.com/mux99/TimeWeaver/wiki/Testing)
    - [Overview of Tests](#overview-of-tests)
    - [Individual Tests](#individual-tests)
 9. [Deployment and Security](https://github.com/mux99/TimeWeaver/wiki/Deployment-and-Security)
