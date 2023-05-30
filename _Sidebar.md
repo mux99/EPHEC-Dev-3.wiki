@@ -5,7 +5,7 @@
 [5. Collaboration](https://github.com/mux99/TimeWeaver/wiki/Collaboration)
 
 
-1. [Subject and Group](https://github.com/mux99/TimeWeaver/wiki)
+1. [Subject and Group](https://github.com/mux99/TimeWeaver/wiki/Home1)
 2. [Needs Analysis and Backlog](#needs-analysis-and-backlog)
    - [Description of the Client](#description-of-the-client)
    - [Client Contacts](#client-contacts)
