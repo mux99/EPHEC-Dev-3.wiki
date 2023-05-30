@@ -1,8 +1,8 @@
-# Bilan de la web app réalisée
+# Web App Summary
 
 _[Etes-vous arrivés au bout du projet?  Chacune des phases a-t-elle été correctement menée à bien?  Le client est-il content?  Et vous? Que faudrait-il ajouter ? ]_
 
-# Points forts du projet
+# Project Strengths
 
 _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]_
 
@@ -16,7 +16,7 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 
 ## Etudiant 4
 
-# Bilan de la Collaboration
+# Collaboration Summary
 
 [Quelles conclusions tirez-vous de cette collaboration au niveau des interactions, des outils, du temps?  Que changeriez vous une prochaine fois pour améliorer ça? Proposez des pistes/mesures **concrètes**. ]
 ## Bilan de l'organisation du groupe
@@ -25,7 +25,7 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 
 ## Bilan de l'utilisation du gestionnaire de tâches
 
-# Temps consacré au projet 
+# Time Spent on the Project
 
 [Tableau à adapter à votre projet sur base de vos timesheets]
 
@@ -43,7 +43,7 @@ _[+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il
 
 _[Et pour information : combien de US et de TT avez-vous implémentées ? Combien de commits avez-vous effectués ?]_
 
-# Bilan global de la réalisation
+# Overall Achievement Summary
 
 ## Historique des fonctionnalités
 
@@ -58,6 +58,6 @@ _[Explications de l'évolution éventuelle des choix de conception au cours du p
 _[Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées. A refaire, comment améliorer l'application ?]_
 
 
-# Bilans individuels
+# Individual Summaries
 
 _[Les bilans individuels sont à soumettre sur le devoir correspondant sur le Moodle du cours, ou bien via un formulaire à venir.]_
