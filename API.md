@@ -28,6 +28,22 @@
 |`PUT /api/timelines/:id`| **n** *string*: name of the timeline <br>**d** *string*: description of the timeline <br>**s** *date*: starting year of the timeline <br>**e** *date*: ending year of the timeline <br>**j** *json*: partial json of changes | / | YES | update a timeline |
 |`DELETE /api/timelines/:id`|**e** *string*: email address <br>**p** *string*: password| / | YES | delete a timeline |
 
+## Event specific endpoints
+|Endpoint|Input|Output|Token?|Description|
+| --- | --- | --- | --- | --- |
+|`GET /api/projects/:pid/events/:eid`| **pid** *uuid*: id of the project <br>**eid** *uuid*: id of the event| **event** *json* | NO | Get all the info of an event |
+|`POST /api/projects/:pid/timelines/:tid/events`| **pid** *uuid*: id of the project <br>**tid** *uuid*: id of the timeline | / | NO | Create a new event in a timeline |
+|`PUT /api/projects/:pid/events/:eid` | **pid** *uuid*: id of the project <br> **eid** *uuid*: id of the event to modify <br> **title** *string*: title of the event (optional) <br> **description** *text*: description of the event (optional) <br> **date** *string*: date of the event (optional) | / | NO | Update an event |
+|`DELETE /api/projects/:pid/events/:eid` | **pid** *uuid*: id of the project <br> **eid** *uuid*: id of the event| / | NO | Delete an event |
+
+## Period specific endpoints
+|Endpoint|Input|Output|Token?|Description|
+| --- | --- | --- | --- | --- |
+|`GET /api/timelines/:tid/periods/:id` | **tid** *uuid*: id of the timeline <br>**id** *uuid*: id of the period | **period** *json* | NO | Get all the info on a period |
+|`POST /api/timelines/:tid/periods` | **tid** *uuid*: id of the timeline | / | NO | Create a new period in a timeline|
+|`PUT /api/timelines/:tid/periods/:id` | **tid** *uuid*: id of the timeline <br>**id** *uuid*: id of the period <br>**n** *string*: title of the period (optional) <br>**d** *text*: description of the period (optional) <br> **s** *string*: start of the period (optional) <br>**e** *string*: end of the period (optional)<br> **c** *string*: color of the timeline in hex code| / | NO |Modify a period|
+|`DELETE /api/timelines/:tid/periods/:id`| **tid** *uuid*: id of the timeline <br> **id** *uuid*: id of the period| / | NO | Delete a period|
+
 ### `GET /api/projects` & `GET /api/user_projects` json response
 ```
 {
