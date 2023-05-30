@@ -1,4 +1,4 @@
-# Présentation globale des tests
+# Overview of Tests
 
 [Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
 
@@ -27,7 +27,7 @@
 
 [Analyse de la qualité de la validation du projet]
 
-# Tests individuels
+# Individual Tests
 
 ## Etudiant 1
 
