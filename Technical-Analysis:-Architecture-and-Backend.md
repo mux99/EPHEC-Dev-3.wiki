@@ -37,3 +37,9 @@ Exemples de ce qu'il ne faut pas faire : "Nous avons choisi Django"
 [Explication du fonctionnement du backend. Par exemple : Explication du "voyage" d'une requête entre la réception de la requête sur une route donnée et l'envoi d'une réponse]
 
 # Database
+[Technologie choisie]
+
+1. Justification du choix
+2. Diagrammes
+
+[Schémas EA / Relationnel de la DB] [Texte expliquant les diagrammes et justifiant les choix de conception]
