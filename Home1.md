@@ -10,9 +10,6 @@
 |Gendebien Jonas|jgendebien|[here](https://trello.com/c/6i3wkjcG/21-save-project-timeline-to-pdf-xl)|--TBD--|
 |Dourov Maxime|mux99|[here](https://trello.com/c/vwstuERu/7-customize-theme-m)|[commit1](https://github.com/mux99/TimeWeaver/commit/4ec79bc9b3e222e80aed0a831d71bdfd4bc773ff) [commit2](https://github.com/mux99/TimeWeaver/commit/987bc88d76a497f8b6e390ec2ed1f7c5ba9efbba)|
 
-[Trello](https://trello.com/b/1DLdRmif/us-client)  
-[Clockify](https://app.clockify.me/projects/63e0f196e057bd20326b5047/edit)
-
 # Project Description
 ## Client
 Our client is a hobbyist who does world-buiding and rôleplaying he recently finished his studies and want to spend more time on his writing projects and optimize his aproach. He currently use Word, Exel and plain old paper to compile infomation about his world. given the fact that it is not practical for events and dates, he wants an application that can help manage his events in timelines grouped by projects.
@@ -38,3 +35,7 @@ TimeWeaver is more user-friendly and ergonomics than alternatives.
 * Backend: `Ruby on Rails`
 * Frontend: `Angular`
 * Database: `PostgreSQL`
+
+# Project website
+
+# link to tools
