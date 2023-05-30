@@ -12,7 +12,7 @@
    - [Project Description](#project-description)
    - [UI Design](#ui-design)
    - [Backlog](#backlog)
-3. [Technical Analysis: Architecture and Backend](#technical-analysis-architecture-and-backend)
+3. [Technical Analysis: Architecture and Backend](https://github.com/EphecLLN/Dev-Web-2023/wiki/Architecture-et-Backend)
    - [Architecture](#architecture)
    - [Backend](#backend)
    - [Database](#database)
