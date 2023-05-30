@@ -1,12 +1,12 @@
 # Déploiement
-## Choix du serveur d'hébergement
+## Server Choice
 
 [Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
-## Technique de déploiement
+## Deployment Technique
 
 [Schéma + explication de la méthodologie de déploiement du code sur le serveur. Quand le code est-il déployé/mis à jour? Quelles sont les étapes? Les outils utilisés? Avez-vous mis de l'automatisation en place? ]
 # Sécurisation
-## Analyse de la sécurité
+## Security Analysis
 ### Biens à protéger
 
 [Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité. Vous devriez au minimum aborder :
@@ -29,16 +29,16 @@ Classez ces menaces en fonction du risque.]
 ### Suivi de la sécurisation
 
 [Au quotidien, comment s'assurer que l'application n'est pas compromise? Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? ]
-## Validation de la sécurité
+## Security Validation
 
 [Avez-vous utilisé des outils de vérification de la sécurité de votre application? Ou avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe? ]
-## Cadre légal
+## Legal Framework
 ### Contraintes légales
 
 [Présentation des contraintes légales s'appliquant à votre application]
 ### Mise en oeuvre de ces contraintes
 
 [Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet]
-## Bilan de la sécurisation
+## Security Summary
 
 [D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi?]
