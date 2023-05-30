@@ -37,5 +37,8 @@ TimeWeaver is more user-friendly and ergonomics than alternatives.
 * Database: `PostgreSQL`
 
 # Project website
+[website project](#)
 
 # link to tools
+[Trello](https://trello.com/b/1DLdRmif/us-client)  
+[Clockify](https://app.clockify.me/projects/63e0f196e057bd20326b5047/edit)
