@@ -10,18 +10,17 @@
 ### Biens à protéger
 
 [Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité. Vous devriez au minimum aborder :
-
-    Le code,
-    la DB
-    et le serveur. ]
+* Le code,
+* la DB
+* et le serveur. ]
 
 ### Risques
 
 [Pour chaque élément, indiquez :
 
-    quelles menaces risquent de l'impacter,
-    avec quelle probabilité
-    et quel impact de l'attaque qui résulterait de cette menace.
+* quelles menaces risquent de l'impacter,
+* avec quelle probabilité
+* et quel impact de l'attaque qui résulterait de cette menace.
 
 Classez ces menaces en fonction du risque.]
 ### Contre-mesures
