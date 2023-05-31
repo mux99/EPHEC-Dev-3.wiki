@@ -30,7 +30,6 @@ Then, contrary to Aeon, TimeWeaver is free and you can subscribe to TimeWeaver i
 TimeWeaver is more user-friendly and ergonomics than alternatives.
 
 # Chosen Technologies
-
 ### Technologies list
 * Backend: `Ruby on Rails`
 * Frontend: `Angular`
