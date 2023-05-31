@@ -24,5 +24,6 @@ In summary, our Git Flow workflow is minimal enough to allow us to work efficien
 ## Group tools for communication
 Work sessions are not structured, the group is in almost constant communication to a discrod server wich allows all the members to stay informed of who is doing what and of the different elements that needs to be done. The discord server allows a fluid communication and an easy way to share files and resources. It also allows to organise semi-spontaneaous voice calls for matters that requires it. More formal meetings are oganised every thursdays between 8:30 am and 10:30 am. During those meetings the team reflects on the organisation of the group and the project as well as its progression. Notes of the meeting are kept in the discord server. The team holds a IRL group work session every thursday between 10:45 am and 12:45 am during those sessions the group starts putting in place the solution brought up during the weekly meeting.
 # Code Quality
+Our group has adhered to an appropriate coding convention and established a frontend file structure using camelCase. We aimed to maintain consistency and readability throughout our codebase.
 
-[Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]
+Additionally, although the linters initially encountered some issues, we made every effort to optimize their functionality. Despite the challenges, we strived to ensure our code was as clean and error-free as possible.
