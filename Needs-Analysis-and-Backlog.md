@@ -23,38 +23,31 @@ The call usually lasts 15-30 minutes, depending on the features to present and t
 
 # Project Description
 
-1. Contexte
+### target users
+The target audience of our project is mainly people who do world-building and history teachers. The goal is to help them to manage timelines with a complete application and an ergonomic interface.
 
-2. Description du besoin
+### competitors / alternatives
+The client wants a replacement for other software like [Aeon Timelines](https://timeline.app/) which works well for making timelines but is very expensive (58€ for a year of updates then 22€ more for each update).
 
-[claire et complète + comment il se débrouille actuellement]
+### Advantages compared to the competitor
+First of all, TimeWeaver timelines are more customizable by example the number of days in a year.
+Then, contrary to Aeon, TimeWeaver is free and you can subscribe to TimeWeaver in order to have more options. 
+TimeWeaver is more user-friendly and ergonomics than alternatives.
 
-3. Solution imaginée avec le client
-
-[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]
-
-4. Objectif / valeur ajoutée du projet pour le client
-
-5. Contraintes
-
-[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]
-
-6. Alternatives existantes
-
-[avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]
-
-7. Objectifs long terme de ce projet
+### Long-term objectives of this project
 
 [S'il y en a, quid du suivi, de la maintenance, du coût ?]
 
 # UI Design
 
-1. Présentation des principes de conception UI/UX
+UI/UX design principles are important for creating a user-friendly and engaging interface. In our project, we have used these principles to make sure that the user experience is great. The design of our user interface focuses on making it easy for users to use, efficient, and enjoyable.
 
-Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique
+Firstly, we have planned the structure of the site carefully so that it is easy to navigate and find what users are looking for. Moving around the website is smooth and straightforward.
 
-2. Design
+Secondly, we have included features that give users feedback, so they know what happens when they do something. This could be visual signs, messages, or interactive elements. Users get information that helps them understand the results of their actions.
 
-[Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...]
+Moreover, our design is clear and easy to understand. Users can easily figure out where to click, how to move around, and what they can do. The visual elements like buttons, icons, and menus are designed in a way that makes it easy for users to know what they mean.
+
+Overall, our project's UI/UX design focuses on making the website easy to use and understand. Users can navigate without any trouble, understand what they can do, and have a good experience while using the design elements.
 
 # Backlog
