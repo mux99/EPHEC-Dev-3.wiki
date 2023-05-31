@@ -35,8 +35,7 @@ Then, contrary to Aeon, TimeWeaver is free and you can subscribe to TimeWeaver i
 TimeWeaver is more user-friendly and ergonomics than alternatives.
 
 ### Long-term objectives of this project
-
-[S'il y en a, quid du suivi, de la maintenance, du coût ?]
+The client wishes to host the website locally on a Raspberry Pi with HTTPS security and the database security measures we previously implemented. This would allow them to enjoy their own application and also share it with others while managing a business through premium users, which will be implemented in the future.
 
 # UI Design
 
