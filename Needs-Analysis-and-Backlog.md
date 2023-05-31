@@ -15,8 +15,13 @@ The call usually lasts 15-30 minutes, depending on the features to present and t
 |May 7, 2023|We show all user stories advancement and implementation to the client. We also show the global progress of the website because we didn't do so in a while. <ul><li>Search global projects as a visitor on landing page<li>Customize theme from profile page <li>Export a project from project page<li>Export a project to PDF <li>New design <li>Profile page of users</ul>|The client was really satisfied about new colors themes and update. He was happy about new profile page but some updates were asked|
 |May 27, 2023|We showed the progress of the timeline page, which includes periods, customization of dates, and events. There was still an important user story remaining, which was to add and remove users from a project, but it is not yet functional. Many updates have been made at the code level, which is why we explained to the client that there was less to present this time.|The client was still satisfied with the progress of the project, but emphasized that the timeline feature remains the top priority moving forward. Regarding the addition of users to a project, the client expressed their desire to see it implemented and would be happy with its inclusion.|
 
-# Project Description
+![image](https://github.com/mux99/TimeWeaver/assets/92318644/366e8f7e-e1c9-4cba-aa57-098c7fbf75f0)
+![image](https://github.com/mux99/TimeWeaver/assets/92318644/b5c6f4ff-0233-4db1-a736-4f65a213f466)
+![image](https://github.com/mux99/TimeWeaver/assets/92318644/e65076e6-9abc-4b6a-a3fa-b1b76b17b9b7)
+![image](https://github.com/mux99/TimeWeaver/assets/92318644/3d94e25b-8692-4467-83cc-64e4b1c8ce09)
 
+
+# Project Description
 
 1. Contexte
 
