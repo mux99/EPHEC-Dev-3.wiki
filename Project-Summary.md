@@ -21,9 +21,9 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 [Quelles conclusions tirez-vous de cette collaboration au niveau des interactions, des outils, du temps?  Que changeriez vous une prochaine fois pour améliorer ça? Proposez des pistes/mesures **concrètes**. ]
 ## Bilan de l'organisation du groupe
 
-## Bilan de l'utilisation de Git
+## Review of using Git
 
-## Bilan de l'utilisation du gestionnaire de tâches
+## Task manager usage report
 
 # Time Spent on the Project
 
@@ -45,15 +45,15 @@ _[Et pour information : combien de US et de TT avez-vous implémentées ? Combie
 
 # Overall Achievement Summary
 
-## Historique des fonctionnalités
+## Feature History
 
 _[Descriptions des fonctionnalités réalisées aux différentes étapes du projet (ex : MVP, sprint 1, ...), type "release notes"]_
 
-## Historique de conception
+## Design History
 
 _[Explications de l'évolution éventuelle des choix de conception au cours du projet.  Par ex : Changement d'architecture, modification de certains choix technologiques, refactoring approfondi, ... ]_
 
-## Bugs résiduels / dette technique
+## Residual bugs / technical debt
 
 _[Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées. A refaire, comment améliorer l'application ?]_
 
