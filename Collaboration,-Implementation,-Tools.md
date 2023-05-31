@@ -21,7 +21,8 @@ The DEV branch serves as a merging ground for completed features, allowing devel
 
 In summary, our Git Flow workflow is minimal enough to allow us to work efficiently on our project without losing time merging together small functionalities. And it's still complete and precise enough to stay organise and ensuring the quality and stability of our code.
 
-[Quels autres outils ont été utilisés? Pourquoi?]
+## Group tools for communication
+Work sessions are not structured, the group is in almost constant communication to a discrod server wich allows all the members to stay informed of who is doing what and of the different elements that needs to be done. The discord server allows a fluid communication and an easy way to share files and resources. It also allows to organise semi-spontaneaous voice calls for matters that requires it. More formal meetings are oganised every thursdays between 8:30 am and 10:30 am. During those meetings the team reflects on the organisation of the group and the project as well as its progression. Notes of the meeting are kept in the discord server. The team holds a IRL group work session every thursday between 10:45 am and 12:45 am during those sessions the group starts putting in place the solution brought up during the weekly meeting.
 # Code Quality
 
 [Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]
