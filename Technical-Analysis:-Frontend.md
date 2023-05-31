@@ -38,3 +38,4 @@ style.scss contains all colors and variables of the website. each **page** compo
 ![image](https://github.com/mux99/TimeWeaver/assets/92318644/3d94e25b-8692-4467-83cc-64e4b1c8ce09)
 ![image](https://github.com/mux99/TimeWeaver/assets/92318644/f6125502-0a73-4a33-8d4e-2fcf29c7a129)
 ![image](https://github.com/mux99/TimeWeaver/assets/92318644/c2121c00-1426-477d-80a1-7e8a6081b64d)
+![image](https://github.com/mux99/TimeWeaver/assets/92318644/8087840b-4072-4310-926d-845c62362bba)
