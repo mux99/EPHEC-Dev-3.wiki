@@ -50,3 +50,4 @@ Moreover, our design is clear and easy to understand. Users can easily figure ou
 Overall, our project's UI/UX design focuses on making the website easy to use and understand. Users can navigate without any trouble, understand what they can do, and have a good experience while using the design elements.
 
 # Backlog
+[Trello link for Backlog](https://trello.com/b/1DLdRmif/us-client)  
