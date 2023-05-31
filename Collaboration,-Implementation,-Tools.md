@@ -1,22 +1,25 @@
 # Group Organization
+## group and client communication
+Jonas is responsible for managing customer interactions through Discord discussions, and meetings are organized between the customer and the team. These meetings are scheduled after major developments in the application, as the client is not always available. Therefore, it's important to maximize the value of each interview.
 
-[Présentation de la manière dont votre groupe s'organise : réunions, communications, planification...]
 # Group Atmosphere
+## group attribution
+The way we attribute the different tasks are quite fluid, we are a small team and this is mainly a didactic project so it's important that every member of the team is involved in most of the developpement steps. Nonetheless we still asigned some broad roles based on the skills and the personal preferences of the different members of the team. Maxim is the head of the project developepent team and also the head of the frontend developement. Achilles is the head of the backend developement. One of their roles is also to asign the tasks to Simon and Jonas. Simon is more focused on the frontend developement and Jonas ond the backend. But, once again, it's important for the team to involve as much member as possible on every step of the developement process to improve the learning opportunities.
 
-[Est-ce que tout se passe bien ? Quels problèmes avez-vous rencontrés ? Comment le avez-vous résolus ? Est-ce que tout le monde a l'impression que le groupe est suffisamment organisé ? Que les autres travaillent suffisamment ? Sinon, quelles solutions aimeriez-vous mettre en place ?]
 # Tools Used
+Regarding the tools used to develop the application, we use [Visual studio code ](https://code.visualstudio.com/). To manage the push/pull of the project some people in the group use Github desktop and others gitkraken.
+As requested, to manage user stories, we use trello. And finally, different resource sites are employed by the members of the group.
+
 ## Git
+Our group uses Git to manage the versions of our project. We use GitHub to host our repository and facilitate collaboration between team members. To ensure a consistent development process and avoid merge conflicts, we adopted the Git Flow workflow.
 
-[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ... A valider lors du cours de gestion de projet.]
-## Gestionnaire de tâches
+We have a small team, and the different functionalities of our application are not individualy significant enough to require their own brach. Therefore, we decided to structure our Git Workflow in four branches : `main`, `DEV`, `BACKEND` and `FRONTEND`
 
-[Explication de comment vous avez organisé votre gestionnaire de tâches. Si vous changez en cours de route, expliquez quoi et pourquoi]
-## Gestionnaire de temps
-## Outils de communication et de partage
-## Outils de développement
+The FRONTEND branch, houses the latest version of the frontend work done on Angular. Meanwhile, the BACKEND branch contains the most recent version of the backend work carried out on Ruby on Rails, as its name implies.
 
-[IDE, extensions, test, etc...]
-## Autres outils
+The DEV branch serves as a merging ground for completed features, allowing developers to fix potential problems and to develop a stable version of the app before integreating it to the main branch.
+
+In summary, our Git Flow workflow is minimal enough to allow us to work efficiently on our project without losing time merging together small functionalities. And it's still complete and precise enough to stay organise and ensuring the quality and stability of our code.
 
 [Quels autres outils ont été utilisés? Pourquoi?]
 # Code Quality
