@@ -2,7 +2,7 @@
 |Endpoint|Input|Output|Token?|Description|
 | --- | --- | --- | --- | --- |
 |`POST /api/users`|**e** *string*: email address <br>**n** *string*: username <br>**p** *string*: password| / | NO | Create a new user |
-|`POST /api/login`|**e** *string*: email address <br>**p** *string*: password|**ckeck** *boolean*: login succes<br>**token** *string*: session token<br>**ttl** *number*: token ttl in days| NO | login an existing user |
+|`POST /api/login`|**e** *string*: email address <br>**p** *string*: password|**check** *boolean*: login succes<br>**token** *string*: session token<br>**ttl** *number*: token ttl in days| NO | login an existing user |
 |`DELETE /api/login`| **a** *boolean*: true to remove all active sessions | / | YES | Log out of current or all sessions |
 |`GET /api/me`| / |**email** *string* <br>**name** *string* <br>**tag** *number* <br>**created** *string*| YES | Get a user's info |
 |`PUT /api/me`|**e** *string*: email address <br>**n** *string*: new username <br>**op** *string*: old password, required if updating the password <br>**p** *string*: new password <br>**t** *json*: selected theme of user| / | YES | Edit a user's info |
@@ -15,10 +15,10 @@
 |`GET /api/projects`| / | **projects** *json*: [see below] | NO | Get list of public projects |
 |`POST /api/projects`| / | **id** *string*: the id of the project just created | YES | Create a new project |
 |`GET /api/projects/:id`| / | **project** *json* [see below] | ~ | Get all info on a project|
-|`DELETE /api/projects/:id`|**e** *string*: email address <br>**p** *string*: password| / | YES | Delete a project |
-|`PUT /api/projects/:id`|**n** *string*: name of the project <br>**d** *string*: description of the project <br>**v** *boolean*: visibility of the project <br>**t** *string*: text of the project| / | YES | Update a project|
-|`PUT /api/projects/:id/user`|**e** *string*: email address of the user to add| / | YES | Add contributor to project|
-|`DELETE /api/projects/:id/user`|**e** *string*: email address of the user to remove| / | YES | Remove contributor form project|
+|`DELETE /api/projects/:id`|/| / | NO | Delete a project |
+|`PUT /api/projects/:id`|**n** *string*: name of the project <br>**d** *string*: description of the project <br>**v** *boolean*: visibility of the project <br>**t** *string*: text of the project| / | NO | Update a project|
+|`PUT /api/projects/:id/user`|**e** *string*: email address of the user to add| / | NO | Add contributor to project|
+|`DELETE /api/projects/:id/user`|**e** *string*: email address of the user to remove| / | NO | Remove contributor form project|
 |`GET /api/projects/:id/users`|**id** *uuid*: id of the project | **users** *json* | NO | Get a list of the members of a given project|
 |`GET /api/projects_dl/:id`|**id** *uuid*: id of the project| **project** *json* | NO | Get the json of a project (download version)|
 
