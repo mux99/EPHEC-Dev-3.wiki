@@ -31,3 +31,10 @@ user actions is always present (sometimes hidden) it handles all query related t
 
 style.scss contains all colors and variables of the website. each **page** component has a script launch on load for removing other pages (it is the page loading system)
 
+## Design update screenshots
+![image](https://github.com/mux99/TimeWeaver/assets/92318644/366e8f7e-e1c9-4cba-aa57-098c7fbf75f0)
+![image](https://github.com/mux99/TimeWeaver/assets/92318644/b5c6f4ff-0233-4db1-a736-4f65a213f466)
+![image](https://github.com/mux99/TimeWeaver/assets/92318644/e65076e6-9abc-4b6a-a3fa-b1b76b17b9b7)
+![image](https://github.com/mux99/TimeWeaver/assets/92318644/3d94e25b-8692-4467-83cc-64e4b1c8ce09)
+![image](https://github.com/mux99/TimeWeaver/assets/92318644/f6125502-0a73-4a33-8d4e-2fcf29c7a129)
+![image](https://github.com/mux99/TimeWeaver/assets/92318644/c2121c00-1426-477d-80a1-7e8a6081b64d)
