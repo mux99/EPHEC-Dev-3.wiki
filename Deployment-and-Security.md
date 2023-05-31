@@ -1,20 +1,20 @@
-# Déploiement
+# Deployment
 ## Server Choice
 
 [Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
 ## Deployment Technique
 
 [Schéma + explication de la méthodologie de déploiement du code sur le serveur. Quand le code est-il déployé/mis à jour? Quelles sont les étapes? Les outils utilisés? Avez-vous mis de l'automatisation en place? ]
-# Sécurisation
+# Securing
 ## Security Analysis
-### Biens à protéger
+### Assets to be protected
 
 [Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité. Vous devriez au minimum aborder :
 * Le code,
 * la DB
 * et le serveur. ]
 
-### Risques
+### Risks
 
 [Pour chaque élément, indiquez :
 
