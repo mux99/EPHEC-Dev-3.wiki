@@ -18,17 +18,6 @@ Our client is a hobbyist who does world-buiding and rôleplaying he recently fin
 ### What is the project
 The client wants a tool to manage events timelines for creative works. The application cab create timelines, add events to them and define time periods. The timelines are fully customizable in term of appearance as well as the length of years, months and weeks. The timelines can be grouped in projects for organizational purpose. It is also possible to collaborate with other users on a same project.  
 
-### target users
-The target audience of our project is mainly people who do world-building and history teachers. The goal is to help them to manage timelines with a complete application and an ergonomic interface.
-
-### competitors / alternatives
-The client wants a replacement for other software like [Aeon Timelines](https://timeline.app/) which works well for making timelines but is very expensive (58€ for a year of updates then 22€ more for each update).
-
-### Advantages compared to the competitor
-First of all, TimeWeaver timelines are more customizable by example the number of days in a year.
-Then, contrary to Aeon, TimeWeaver is free and you can subscribe to TimeWeaver in order to have more options. 
-TimeWeaver is more user-friendly and ergonomics than alternatives.
-
 # Chosen Technologies
 ### Technologies list
 * Backend: `Ruby on Rails`
