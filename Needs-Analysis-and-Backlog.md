@@ -29,6 +29,13 @@ The target audience of our project is mainly people who do world-building and hi
 ### competitors / alternatives
 The client wants a replacement for other software like [Aeon Timelines](https://timeline.app/) which works well for making timelines but is very expensive (58€ for a year of updates then 22€ more for each update).
 
+### Application users
+* `Visitor` : An average person browsing our site without being logged in.
+* `Member`: A person who has already created an account and is logged in with it.
+* `Project owner`: the person who created a project, differs only in limited ways
+* `Premium user`: A user who has paid for the premium version of the application to have additional features.
+
+
 ### Advantages compared to the competitor
 First of all, TimeWeaver timelines are more customizable by example the number of days in a year.
 Then, contrary to Aeon, TimeWeaver is free and you can subscribe to TimeWeaver in order to have more options. 
@@ -36,6 +43,8 @@ TimeWeaver is more user-friendly and ergonomics than alternatives.
 
 ### Long-term objectives of this project
 The client wishes to host the website locally on a Raspberry Pi with HTTPS security and the database security measures we previously implemented. This would allow them to enjoy their own application and also share it with others while managing a business through premium users, which will be implemented in the future.
+
+
 
 # UI Design
 
