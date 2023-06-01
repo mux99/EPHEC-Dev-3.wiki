@@ -1,10 +1,3 @@
-[1. Home](https://github.com/mux99/TimeWeaver/wiki)  
-[2. Client Analysis](https://github.com/mux99/TimeWeaver/wiki/'Client'-Relation)  
-[3. Architecture](https://github.com/mux99/TimeWeaver/wiki/Architecture)  
-[4. API](https://github.com/mux99/TimeWeaver/wiki/API)  
-[5. Collaboration](https://github.com/mux99/TimeWeaver/wiki/Collaboration)
-
-
 1. [Subject and Group](https://github.com/mux99/TimeWeaver/wiki/Home1)
 2. [Needs Analysis and Backlog](https://github.com/mux99/TimeWeaver/wiki/Needs-Analysis-and-Backlog)
    - [Description of the Client](https://github.com/mux99/TimeWeaver/wiki/Needs-Analysis-and-Backlog#description-of-the-client)
