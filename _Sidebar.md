@@ -1,4 +1,4 @@
-1. [Subject and Group](https://github.com/mux99/TimeWeaver/wiki/Home1)
+1. [Subject and Group](https://github.com/mux99/TimeWeaver/wiki/Home)
 2. [Needs Analysis and Backlog](https://github.com/mux99/TimeWeaver/wiki/Needs-Analysis-and-Backlog)
    - [Description of the Client](https://github.com/mux99/TimeWeaver/wiki/Needs-Analysis-and-Backlog#description-of-the-client)
    - [Client Contacts](https://github.com/mux99/TimeWeaver/wiki/Needs-Analysis-and-Backlog#client-contacts)
