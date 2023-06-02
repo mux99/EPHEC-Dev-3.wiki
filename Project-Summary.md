@@ -36,9 +36,12 @@ Similarly, the administrative nature of the GitHub wiki proved to be time-consum
 In hindsight, we could have explored alternative tools or adjusted our usage of these tools to better align with the project's scale and our team's needs.
 
 ## Bilan de l'organisation du groupe
+The collaboration within our group has been excellent because each member had a defined role and responsibility within the project while also having a good understanding of all project facets.
 
+Since we often see each other at school, we have been able to keep each other informed about the project's progress and what needed to be done.
 
 ## Review of using Git
+
 
 ## Task manager usage report
 
