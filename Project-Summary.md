@@ -64,6 +64,21 @@ Trello was still useful, although we believe that for this project, using Discor
 ## Feature History
 
 _[Descriptions des fonctionnalités réalisées aux différentes étapes du projet (ex : MVP, sprint 1, ...), type "release notes"]_
+1. MVP:
+* Implemented basic user registration and login functionality.
+* Developed the core structure of the application's frontend and backend.
+* Basic landing Page 
+
+2. Sprint 1:
+* Improved the user interface and overall design of the application.
+* Create project and add timeline to a project
+* login and registering
+3. Sprint 2:
+* Added a search functionality to easily find projects.
+* Profile page
+* Redesign
+* Appearance
+* Timeline Page
 
 ## Design History
 We did not change the architecture, everything was fine in that aspect.
