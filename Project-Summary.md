@@ -66,13 +66,10 @@ Trello was still useful, although we believe that for this project, using Discor
 _[Descriptions des fonctionnalités réalisées aux différentes étapes du projet (ex : MVP, sprint 1, ...), type "release notes"]_
 
 ## Design History
-
-_[Explications de l'évolution éventuelle des choix de conception au cours du projet.  Par ex : Changement d'architecture, modification de certains choix technologiques, refactoring approfondi, ... ]_
+We did not change the architecture, everything was fine in that aspect.
 
 ## Residual bugs / technical debt
-
-_[Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées. A refaire, comment améliorer l'application ?]_
-
+[Bug search public projet while connected](https://trello.com/c/k18fP7PB/37-search-publics-projects-while-connected)
 
 # Individual Summaries
 
