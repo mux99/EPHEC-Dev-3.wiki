@@ -1,6 +1,14 @@
 # Web App Summary
 
-_[Etes-vous arrivés au bout du projet?  Chacune des phases a-t-elle été correctement menée à bien?  Le client est-il content?  Et vous? Que faudrait-il ajouter ? ]_
+Due to the complexity of our project, we were unable to implement all the desired features requested by our team and the client. Nevertheless, we successfully completed the different phases of the project.
+
+From the beginning, we dedicated time to understand the client's needs and expectations. We conducted a detailed analysis and planning to ensure the success of each stage of the application development.
+
+The final product reflects the vision we developed together, with an emphasis on stability and quality.
+
+Unfortunately, due to technical constraints, tight deadlines, or other factors, certain specific features could not be integrated into the final application.
+
+However, we are delighted to note that the client is satisfied with the application as a whole. The missing features have not compromised the overall usefulness of the application or its ability to meet your main requirements.
 
 # Project Strengths
 
