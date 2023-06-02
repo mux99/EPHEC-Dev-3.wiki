@@ -63,7 +63,6 @@ Trello was still useful, although we believe that for this project, using Discor
 
 ## Feature History
 
-_[Descriptions des fonctionnalités réalisées aux différentes étapes du projet (ex : MVP, sprint 1, ...), type "release notes"]_
 1. MVP:
 * Implemented basic user registration and login functionality.
 * Developed the core structure of the application's frontend and backend.
