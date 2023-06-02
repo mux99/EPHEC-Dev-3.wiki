@@ -52,7 +52,7 @@ Trello was still useful, although we believe that for this project, using Discor
 |----------------|---------------|-------------|---------------------|-----------------|
 | Learning       |      25h      |    1-20h    |         5h          |        5h       |
 | User Stories   |      15h      |    10-15h   |         5h          |        5h       |
-| implementation |      50h      |    +-65h    |         5h          |        5h       |
+| implementation |     500h      |    +-65h    |         5h          |        5h       |
 | Wiki           |      10h      |more than 15h|         5h          |        5h       |
 | **Total**      |   **125h**    | **105h**    |      **130h**       |     **130h**    |
 |                |               |             |                     |                 |
