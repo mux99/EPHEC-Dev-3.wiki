@@ -12,17 +12,17 @@ However, we are delighted to note that the client is satisfied with the applicat
 
 # Project Strengths
 
-_[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]_
-
 ## Global 
 
-## Etudiant 1
+## Dourov Maxime
 
-## Etudiant 2
+## Moers Simon
+I have made significant contributions to the frontend of the application, both in terms of design and the overall vision, as well as in utilizing Angular effectively.
+In addition to my contributions on the technical front, I believe I have played a role in helping the team organize and meet project deadlines.
 
-## Etudiant 3
+## Cruquenaire Achille
 
-## Etudiant 4
+## Gendebien Jonas
 
 # Collaboration Summary
 
