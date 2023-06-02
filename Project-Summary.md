@@ -25,9 +25,18 @@ In addition to my contributions on the technical front, I believe I have played 
 ## Gendebien Jonas
 
 # Collaboration Summary
+The collaboration within our group has been excellent because each member had a defined role and responsibility within the project while also having a good understanding of all project facets.
 
-[Quelles conclusions tirez-vous de cette collaboration au niveau des interactions, des outils, du temps?  Que changeriez vous une prochaine fois pour améliorer ça? Proposez des pistes/mesures **concrètes**. ]
+By clearly defining and assigning tasks, we were able to ensure that everyone knew their specific areas of focus while still maintaining a holistic understanding of the project as a whole. This allowed for efficient coordination and effective collaboration among team members.
+
+Regarding the tools we used, while they were generally beneficial, we found that Clockify and Trello ended up consuming a significant amount of time that we did not anticipate necessary considering the size of the project and the group. Although these tools were initially helpful for time tracking and task management, their usage became cumbersome and added unnecessary complexity to our workflow.
+
+Similarly, the administrative nature of the GitHub wiki proved to be time-consuming for our team. While it does provide a useful platform for documentation, it required a considerable investment of time and effort to maintain and navigate through the administrative processes. This detracted from the time we could have spent on more productive tasks.
+
+In hindsight, we could have explored alternative tools or adjusted our usage of these tools to better align with the project's scale and our team's needs.
+
 ## Bilan de l'organisation du groupe
+
 
 ## Review of using Git
 
