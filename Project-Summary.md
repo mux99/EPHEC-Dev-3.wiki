@@ -70,7 +70,3 @@ We did not change the architecture, everything was fine in that aspect.
 
 ## Residual bugs / technical debt
 [Bug search public projet while connected](https://trello.com/c/k18fP7PB/37-search-publics-projects-while-connected)
-
-# Individual Summaries
-
-_[Les bilans individuels sont à soumettre sur le devoir correspondant sur le Moodle du cours, ou bien via un formulaire à venir.]_
