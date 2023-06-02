@@ -41,27 +41,23 @@ The collaboration within our group has been excellent because each member had a 
 Since we often see each other at school, we have been able to keep each other informed about the project's progress and what needed to be done.
 
 ## Review of using Git
-
+Git has been very useful to us. In general, we work locally on the task or implementation that needs to be done and then push it to the corresponding branch.
 
 ## Task manager usage report
+Trello was still useful, although we believe that for this project, using Discord or a dedicated channel for organization would have been sufficient.
 
 # Time Spent on the Project
 
-[Tableau à adapter à votre projet sur base de vos timesheets]
+| Task Type      | Dourov Maxime | Moers Simon | Cruquenaire Achille | Gendebien Jonas |
+|----------------|---------------|-------------|---------------------|-----------------|
+| Learning       |      25h      |    1-20h    |         5h          |        5h       |
+| User Stories   |      15h      |    10-15h   |         5h          |        5h       |
+| implementation |      50h      |    +-65h    |         5h          |        5h       |
+| Wiki           |      10h      |more than 15h|         5h          |        5h       |
+| **Total**      |   **125h**    | **105h**    |      **130h**       |     **130h**    |
+|                |               |             |                     |                 |
+| Commits        |       68      |     39      |         31          |                 |
 
-| Type de tâche | Etudiant 1 | Etudiant 2 | ...| 
-|---------------|------------|------------|----|
-| Apprentissage |      25h   | 35 h       |    |
-| Rédaction US  |      15h   | 10 h       |    |
-| Implem US     |      50h   | 20 h       |    |
-| Tâche techn.  |      3h    | 30 h       |    |
-| Wiki          |      10h   | 5h         |    |
-| ...           |      ...   | ...        |    |
-| **Total**     |   **125h** |**130h**    |    |
-
-_[+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]_
-
-_[Et pour information : combien de US et de TT avez-vous implémentées ? Combien de commits avez-vous effectués ?]_
 
 # Overall Achievement Summary
 
