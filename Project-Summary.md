@@ -15,6 +15,7 @@ However, we are delighted to note that the client is satisfied with the applicat
 ## Global 
 
 ## Dourov Maxime
+Well, saying that my contribution to the paperwork of this project is small would be an understatement. However, I believe that I played a major role in the validation of the works of others and the interoperability of their respective contributions. I should also mention that I am at the origin of the convoluted system resulting in the page displaying timelines, as well as the data structures used for API-frontend communications. 
 
 ## Moers Simon
 I have made significant contributions to the frontend of the application, both in terms of design and the overall vision, as well as in utilizing Angular effectively.
@@ -35,7 +36,7 @@ Similarly, the administrative nature of the GitHub wiki proved to be time-consum
 
 In hindsight, we could have explored alternative tools or adjusted our usage of these tools to better align with the project's scale and our team's needs.
 
-## Bilan de l'organisation du groupe
+## Group organization summary
 The collaboration within our group has been excellent because each member had a defined role and responsibility within the project while also having a good understanding of all project facets.
 
 Since we often see each other at school, we have been able to keep each other informed about the project's progress and what needed to be done.
@@ -48,12 +49,12 @@ Trello was still useful, although we believe that for this project, using Discor
 
 # Time Spent on the Project
 
-| Task Type      | Dourov Maxime | Moers Simon | Cruquenaire Achille | Gendebien Jonas |
-|----------------|---------------|-------------|---------------------|-----------------|
-| Learning       |      25h      |    1-20h    |         5h          |        5h       |
-| User Stories   |      15h      |    10-15h   |         5h          |        5h       |
-| implementation |     500h      |    +-65h    |         5h          |        5h       |
-| Wiki           |      10h      |more than 15h|         5h          |        5h       |
+| Task Type | Dourov Maxime | Moers Simon | Cruquenaire Achille | Gendebien Jonas |
+| --- | --- | --- | --- | --- |
+| Learning | no idea, so mutch |    1-20h    |         5h          |        5h       |
+| User Stories   | 5-7h |    10-15h   |         5h          |        5h       |
+| implementation | 500+ who knows |    +-65h    |         5h          |        5h       |
+| Wiki           | 10h |more than 15h|         5h          |        5h       |
 | **Total**      |   **125h**    | **105h**    |      **130h**       |     **130h**    |
 |                |               |             |                     |                 |
 | Commits        |       68      |     39      |         31          |                 |
