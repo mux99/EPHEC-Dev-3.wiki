@@ -7,6 +7,7 @@ There are a number of potential hosting services, but here are the few serious c
 | google cloud | |
 | aws | |
 | azure | |
+
 [Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
 ## Deployment Technique
 
