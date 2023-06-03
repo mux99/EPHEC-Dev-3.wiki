@@ -63,25 +63,19 @@ Trello was still useful, although we believe that for this project, using Discor
 # Overall Achievement Summary
 
 ## Feature History
+the order of implementation was backwards for most of the project. the reason being, that we had to learn the inner workings of a new framework. It was then decided to implement things in the logical order a user might navigate the website. this enabled us the familiarize ourselves with Angular before attempting the most difficult pages (project or timeline).
 
-1. MVP:
-* Implemented basic user registration and login functionality.
-* Developed the core structure of the application's frontend and backend.
-* Basic landing Page 
+here are the different additions in chronological order. since we had more focus on the long term goal, we will be separating them by week.
+*note: this list is based on the commits and might not reflect the time a feature was completely finished, the items will also be followed by snarky comments contextualizing the changes*
+### Week 1
 
-2. Sprint 1:
-* Improved the user interface and overall design of the application.
-* Create project and add timeline to a project
-* login and registering
-3. Sprint 2:
-* Added a search functionality to easily find projects.
-* Profile page
-* Redesign
-* Appearance
-* Timeline Page
 
 ## Design History
-We did not change the architecture, everything was fine in that aspect.
+### Visuals
+the UX/UI was well established from the start. Still we had a major refactor of the css enabling easier implementation of new UI elements, by standardizing their styles. UX wise, the changes were gradual and slow, they were made as we tested the app.
+
+### Data Structures
+regarding the database only minor changes were made, like the addition of tokens or the change of images to links. The more major changes appended in the various JSONs on the project. a first draft was made at the start but we weren't really sure it was right. they were changes multiple times to arrive a the version used today. 
 
 ## Residual bugs / technical debt
-[Bug search public projet while connected](https://trello.com/c/k18fP7PB/37-search-publics-projects-while-connected)
+see bug tracker: [here](https://trello.com/b/1DLdRmif/us-client)
