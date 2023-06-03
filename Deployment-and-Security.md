@@ -1,17 +1,21 @@
 # Deployment
 ## Server Choice
+for the need of this project a lot of hosting services would work. Google could, AWS and Azure to name a few would be ideal. we would recommend any one of them. With the intention to manually install the service on a VM, we would look for something that has a decent price for Gigabytes of traffic.
 
-There are a number of potential hosting services, but here are the few serious candidates:
-| name | price|
-| --- | --- |
-| google cloud | |
-| aws | |
-| azure | |
+But it is not the solution we went for. since the client is an enthusiast and not a company it is safe to assume that a really small scale initial deployment is preferable to limit cost and use time to perfect the product in 'real' conditions. The deployment in place, then, is simply on a raspberry pi. The scalability is obviously an issue but the solution is free and offers the flexibility needed for the further refining of the app.
 
-[Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
-## Deployment Technique
+As a more long term solution any of the three mentioned above would do, since they allow for safety features and backups needed for a full scale deployment. Price-wise, they are pretty all as vague and op truce as can be. Good luck finding any meaningful pricing.
 
-[Schéma + explication de la méthodologie de déploiement du code sur le serveur. Quand le code est-il déployé/mis à jour? Quelles sont les étapes? Les outils utilisés? Avez-vous mis de l'automatisation en place? ]
+## Deployment
+initial deployment is quite straight-forward:
+- install ruby and rails
+- install postgres
+- create a database
+- pull the main branch of the github
+- do a db migrate to setup the database
+
+it is then only a question of starting the rails server. updates  
+
 # Securing
 ## Security Analysis
 ### Assets to be protected
