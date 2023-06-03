@@ -1,6 +1,12 @@
 # Deployment
 ## Server Choice
 
+There are a number of potential hosting services, but here are the few serious candidates:
+| name | price|
+| --- | --- |
+| google cloud | |
+| aws | |
+| azure | |
 [Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
 ## Deployment Technique
 
