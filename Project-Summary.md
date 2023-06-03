@@ -65,8 +65,9 @@ Trello was still useful, although we believe that for this project, using Discor
 ## Feature History
 the order of implementation was backwards for most of the project. the reason being, that we had to learn the inner workings of a new framework. It was then decided to implement things in the logical order a user might navigate the website. this enabled us the familiarize ourselves with Angular before attempting the most difficult pages (project or timeline).
 
-here are the different additions in chronological order. since we had more focus on the long term goal, we will be separating them by week.
+here are the different additions in chronological order. since we had more focus on the long term goal, we will be separating them by week.  
 *note: this list is based on the commits and might not reflect the time a feature was completely finished, the items will also be followed by snarky comments contextualizing the changes*
+
 ---
 - mock-up of a landing page
 - logo ideas + name
@@ -85,7 +86,7 @@ here are the different additions in chronological order. since we had more focus
 - navigation of timeline (scroll and zoom) now working *what a nightmare, glad it's over*
 ---
 - A LOT of bug-fixing
-- events now visible on the timeline *you can't create on tho -_-'*
+- events now visible on the timeline *you can't create one tho -_-'*
 ---
 - creation of the 'edit' button
 - improvements on the timeline zoom performances
