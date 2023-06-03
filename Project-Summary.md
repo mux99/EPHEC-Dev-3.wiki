@@ -67,7 +67,65 @@ the order of implementation was backwards for most of the project. the reason be
 
 here are the different additions in chronological order. since we had more focus on the long term goal, we will be separating them by week.
 *note: this list is based on the commits and might not reflect the time a feature was completely finished, the items will also be followed by snarky comments contextualizing the changes*
-### Week 1
+---
+- mock-up of a landing page
+- logo ideas + name
+---
+- mostly administrative decisions
+---
+- mock-up of timeline page *not at all working*
+- added sign-in and sign-up pages
+- enabled nav (via user icon)
+---
+- signing up now working
+---
+- mock-up of project page
+- *here starts the branch merging chaos*
+---
+- navigation of timeline (scroll and zoom) now working *what a nightmare, glad it's over*
+---
+- A LOT of bug-fixing
+- events now visible on the timeline *you can't create on tho -_-'*
+---
+- creation of the 'edit' button
+- improvements on the timeline zoom performances
+- visual revamp of the project page *it basically defined our vision of design going forward*
+---
+- projects can now be edited via the edit button
+- added persistence of session via the session token *yes! finally the website was usable. being logged of each time you do anything is a pain*
+---
+- lots apparently *I can only blame myself for my crap naming of some commits*
+- projects can now be exported to single json
+- projects can now be deleted
+- projects can now be set to public
+- timelines are now displayed in the project page *I have no clue if we were able to add new timelines a this point*
+---
+- new and improved animations
+- major rework of css strategy for basic ui elements *in short buttons and inputs were now styled at the app level and not the component, making it easy to add them anywhere*
+- mock-up of profile page
+---
+- users can now select theme in their profile page
+- projects can now be searched in the landing page
+- more small fixes
+---
+- projects can now be imported from json
+- quality of life updates
+- event creation now possible *soon enough -_-*
+- event edition *only seems logic*
+- more nav options *to go from timeline to project etc*
+- added unit test *apparently no clue if it worked*
+- new popup to edit timeline option *finally a way to set the start and end date of the timeline. what, wait it doesn't work??
+- perdiods are now displayed on the timeline, sort of *still cant add one tho. why do a have this deja-vu feeling*
+---
+- failed attempt at a nice system for API call parameters *always fun to revert 8h of work*
+- quality of life *basically implementation of logical behavior of the UI*
+---
+- proper API handling of periods and events
+- a lot of fixing and rework of previous features
+---
+- more fixes *they seem to never end*
+
+ 
 
 
 ## Design History
