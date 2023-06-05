@@ -19,21 +19,59 @@ it is then only a question of starting the rails server. updates
 # Securing
 ## Security Analysis
 ### Assets to be protected
+* Database:
+The database should be safeguarded against SQL injections and unauthorized access. To achieve this:
+Implement strict input validation and parameterization techniques to prevent SQL injection attacks.
+Use secure authentication mechanisms and access controls to limit access to authorized personnel only.
+Regularly update and patch the database management system to address any known vulnerabilities.
 
-[Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité. Vous devriez au minimum aborder :
-* Le code,
-* la DB
-* et le serveur. ]
+* Server: The server hosting the application must have standard security measures in place to ensure the protection of data and resources. Key security aspects include: Generate and configure HTTPS (HTTP over SSL/TLS) to encrypt communications and protect the confidentiality of data transmitted between the server and clients.
+ Implement a firewall to manage and control access to the API, allowing only authorized and legitimate connections while blocking unauthorized access attempts.
+
+By implementing these security measures, the database will be protected against SQL injection attacks and unauthorized access. Additionally, the server will have standard security features such as HTTPS encryption and a firewall to manage API access. These measures will help safeguard the assets and enhance the overall security posture of the project.
 
 ### Risks
+**Database:**
 
-[Pour chaque élément, indiquez :
+Threats:
+1. SQL Injection: An attacker may attempt to inject malicious SQL queries into the application, potentially gaining unauthorized access to or modifying the database.
+2. Unauthorized Access: Unauthorized individuals may attempt to gain access to the database, either through exploiting vulnerabilities or bypassing authentication mechanisms.
 
-* quelles menaces risquent de l'impacter,
-* avec quelle probabilité
-* et quel impact de l'attaque qui résulterait de cette menace.
+Probability:
+1. SQL Injection: Moderate probability, as it is a common and well-known attack vector.
+2. Unauthorized Access: Moderate probability, as unauthorized individuals may attempt to exploit weaknesses in the system.
 
-Classez ces menaces en fonction du risque.]
+Impact:
+1. SQL Injection: High impact, as it can lead to data breaches, unauthorized disclosure of sensitive information, or database manipulation.
+2. Unauthorized Access: High impact, as it can result in data breaches, unauthorized disclosure, or modification of sensitive information.
+
+Risk:
+Considering the probability and impact, the risks associated with the database are classified as significant. Protecting against SQL injection and unauthorized access is crucial to mitigate these risks.
+
+**Server:**
+
+Threats:
+1. Man-in-the-Middle (MitM) Attacks: Attackers may attempt to intercept and manipulate the communication between the server and clients, compromising the confidentiality and integrity of the data transmitted.
+2. Unauthorized API Access: Malicious actors may try to gain unauthorized access to the API, potentially exploiting vulnerabilities or attempting unauthorized actions.
+
+Probability:
+1. Man-in-the-Middle Attacks: Moderate probability, especially in scenarios where communication occurs over untrusted networks or without proper encryption.
+2. Unauthorized API Access: Moderate probability, as API endpoints can be targeted by attackers seeking to exploit vulnerabilities or gain unauthorized control.
+
+Impact:
+1. Man-in-the-Middle Attacks: High impact, as it can lead to data leakage, unauthorized access to sensitive information, or manipulation of data.
+2. Unauthorized API Access: Moderate to high impact, depending on the nature and sensitivity of the actions that can be performed via the API.
+
+Risk:
+Considering the probability and impact, the risks associated with the server are also classified as significant. Implementing HTTPS encryption and a firewall to manage API access are essential to mitigate these risks.
+
+Overall Risk Ranking:
+1. SQL Injection (Database)
+2. Man-in-the-Middle Attacks (Server)
+3. Unauthorized Access (Database)
+4. Unauthorized API Access (Server)
+
+By identifying and prioritizing these risks, appropriate security measures can be implemented to protect the assets, minimize vulnerabilities, and ensure the overall security of the project.
 ### Contre-mesures
 
 [Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place? Indiquez si vous l'avez implémentée ou non, et si oui : comment? Décrivez brièvement les configurations mises en place.]
