@@ -18,28 +18,28 @@ The choice for input value isn't very important as the behavior of the code does
 * `DELETE`: `ActiveRecord::RecordNotFound` exception
 
 ### I/O Tables
-Dummy (valid)|  data:
-* project
-* user
-* token
-* timeline  
+In order to have correct data to work with, some dummy valid records are created for the tests, those will be referred to as:
+* dummy_project
+* dummy_user
+* dummy_token
+* dummy_timeline  
 
 #### User endpoints
 [Code](https://github.com/mux99/TimeWeaver/blob/main/BACKEND/test/controllers/users_controller_test.rb)
 |Route tested|Input Value(s)|Expected output(s)|Received Output OK?|
 |---|---|---|---|
-|GET /api/me | header containing `token` | 200 status and user's info | <- |
+|GET /api/me | header containing dummy_token | 200 status and user's info | <- |
 | | header containing an invalid token | 401 status | <- |
-|GET /api/user_projects | header containing `token` | 200 status <br> list of a user's projects | <- |
+|GET /api/user_projects | header containing dummy_token | 200 status <br> list of a user's projects | <- |
 | | header containing an invalid token | 401 status | <- |
 |POST /api/users | an email that isn't in the DB, username and password| 201 status | <- |
-| | an email that exist in the DB, username and password | 409 status | <- |
-|POST /api/login| an email that exist in the DB and password associated with it | 200 status | <- |
+| | dummy_user's email, username and password | 409 status | <- |
+|POST /api/login| dummy_user's email and password | 200 status | <- |
 | | an email that doesn't exist in the DB and password | 404 status | <- |
-| | an email and the wrong password | 401 status | <- |
-|DELETE /api/login | header containing `token` | 204 status <br> no token linked to that user | <- |
+| | dummy_user's email and the wrong password | 401 status | <- |
+|DELETE /api/login | header containing dummy_token | 204 status <br> no token linked to that user | <- |
 | | header containing an invalid token | 401 status | <- |
-|DELETE /api/me | header containing `token` | 204 status <br> user deleted | PG::ForeignKeyViolation |
+|DELETE /api/me | header containing dummy_token | 204 status <br> user deleted | PG::ForeignKeyViolation |
 | | header containing an invalid token | 401 status | <- |
 
 #### Project endpoints
