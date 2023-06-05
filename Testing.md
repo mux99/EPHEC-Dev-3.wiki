@@ -21,6 +21,7 @@ The choice for input value isn't very important as the behavior of the code does
 In order to have correct data to work with, some dummy valid records are created for the tests, those will be referred to as:
 * dummy_project
 * dummy_user
+* dummy_member
 * dummy_token
 * dummy_timeline  
 
@@ -46,24 +47,24 @@ In order to have correct data to work with, some dummy valid records are created
 [Code](https://github.com/mux99/TimeWeaver/blob/main/BACKEND/test/controllers/projects_controller_test.rb)
 |Route tested|Input Value(s)|Expected output(s)|Received Output OK?|
 |---|---|---|---|
-|GET /api/projects/:id | id of a project | 200 status <br> project's info | <- |
+|GET /api/projects/:id | id of dummy_project | 200 status <br> project's info | <- |
 | | invalid id | ActiveRecord::RecordNotFound exception | <- |
-|GET /api/projects/:id/users | id of a project | 200 status <br> list of the members of a project | <- |
+|GET /api/projects/:id/users | id of dummy_project | 200 status <br> list of the members of a project | <- |
 || invalid id | ActiveRecord::RecordNotFound exception | <- |
-|GET /api/projects_dl/:id | id of a project | 200 status <br> project's info | <- |
+|GET /api/projects_dl/:id | id of dummy_project | 200 status <br> project's info | <- |
 || invalid id | ActiveRecord::RecordNotFound | <- |
-|POST /api/projects | header containing `token` | 201 status <br> id of the new project | <- |
+|POST /api/projects | header containing dummy_token | 201 status <br> id of the new project | <- |
 | | header containing an invalid token | 401 status | <- |
-|PUT /api/projects/:id | n: "new_name" | 204 status <br> project.name == "new_name" | <- |
+|PUT /api/projects/:id | id of dummy_project <br> n: "new_name" | 204 status <br> project.name == "new_name" | <- |
 | | d: "wow a new description!" | 204 status <br>project.description == "wow a new description!" | <- |
 | | v: false | 204 status <br>project.visibility == false | <- |
 | | e: "stuff@stuff.com" | 204 status <br> user linked to "stuff@stuff.com" is a member of the project | <- |
-|DELETE /api/projects/:id | id of a project | 204 status <br> project no longer exists | <- |
+|DELETE /api/projects/:id | id of dummy_project | 204 status <br> project no longer exists | <- |
 | | invalid id | ActiveRecord::RecordNotFound | <- |
-|DELETE /api/projects/:id/user | id of a project and id of a member | 204 <br> given user is no longer a member of the project | <- |
-| | project id and invalid user id | ActiveRecord::RecordNotFound | <- |
+|DELETE /api/projects/:id/user | id of dummy_project and id of dummy_member | 204 <br> dummy_member is no longer a member of the project | <- |
+| | dummy_project id and invalid user id | ActiveRecord::RecordNotFound | <- |
 || user id and invalid project id | ActiveRecord::RecordNotFound | <- |
-|| project id and project owner's id | 403 status | <- |
+|| dummy_project id and project owner's id | 403 status | <- |
 
 #### Timeline tests
 [Code](https://github.com/mux99/TimeWeaver/blob/main/BACKEND/test/controllers/timelines_controller_test.rb)
