@@ -8,12 +8,34 @@ N/A
 
 ## Integration tests: Review
 
+### Methodology
+
 The tests are organized as followed: endpoints for each http verb are grouped into one test, and there is firstly one or more test with valid parameters then a few tests with invalid parameters. What is tested: HTTP status code, return value format when applicable and record modification when applicable.
 The choice for input value isn't very important as the behavior of the code doesn't change much depending on the value. The only differences are the results when inputting valid or invalid values. The behavior when the value is invalid does change depending on the endpoint however:  
 * `GET`: only fails when the requested resource doesn't exist, in which case it will raise an `ActiveRecord::RecordNotFound` exception
 * `POST`: failure depends on the endpoints, it can either be a 409 error code (if the resource created already exist), 401 code (bad password) or `ActiveRecord::RecordNotFound` exception
 * `PUT`: `ActiveRecord::RecordNotFound` exception
 * `DELETE`: `ActiveRecord::RecordNotFound` exception
+
+### I/O Tables
+Dummy data:
+* project
+* user
+* token
+* timeline  
+
+#### User endpoints
+|Route tested|Input Value(s)|Expected output(s)|Received Output OK?|
+|---|---|---|---|
+|GET /api/me | header containing `token` | 200 status and user's info | <- |
+|GET /api/me | header containing an invalid token | 401 status | <- |
+|GET /api/user_projects | header containing `token` | 200 status and a list of a user's projects | <- |
+|GET /api/user_projects | header containing an invalid token | 401 status | <- |
+|POST /api/users | an email that isn't in the DB, username and password| 201 status | <- |
+|POST /api/users | an email that exist in the DB, username and password | 409 status | <- |
+|POST /api/login| an email that exist in the DB and password associated with it | 200 status | <- |
+|POST /api/login | an email that doesn't exist in the DB and password | 404 status | <- |
+|POST /api/login | an email and the wrong password | 401 status | <- |
 
 
 ## End-to-end tests: Review
