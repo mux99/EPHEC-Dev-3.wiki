@@ -84,23 +84,3 @@ Dummy (valid)|  data:
 ## End-to-end tests: Review
 
 N/A
-
-## General results of the tests
-
-[Analyse de la qualité de la validation du projet]
-
-# Individual Tests
-
-## Etudiant 1
-
-_[Bilan personnel de la réalisation des tests, ce que l'étudiant a testé.]_
-
-_[Lien vers le code de test produit par l'étudiant]_
-
-_[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
-
-## Etudiant 2
-
-## Etudiant 3
-
-## Etudiant 4
