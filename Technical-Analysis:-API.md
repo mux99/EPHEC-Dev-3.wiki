@@ -29,7 +29,7 @@
 |`POST /api/projects/:id/timelines`| / | / | NO | Create a new timeline |
 |`GET /api/projects/:id/timelines/:id`| / | **timeline** *json*: [see below] | NO | Get all info on a timeline |
 |`PUT /api/timelines/:id`| **n** *string*: name of the timeline <br>**d** *string*: description of the timeline <br>**s** *date*: starting year of the timeline <br>**e** *date*: ending year of the timeline <br>**j** *json*: partial json of changes | / | NO | update a timeline |
-|`DELETE /api/timelines/:id`|**e** *string*: email address <br>**p** *string*: password| / | NO | delete a timeline |
+|`DELETE /api/timelines/:id`| / | / | NO | delete a timeline |
 
 ## Event specific endpoints
 |Endpoint|Input|Output|Token?|Description|
