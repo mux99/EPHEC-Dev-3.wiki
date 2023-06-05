@@ -72,18 +72,42 @@ Overall Risk Ranking:
 4. Unauthorized API Access (Server)
 
 By identifying and prioritizing these risks, appropriate security measures can be implemented to protect the assets, minimize vulnerabilities, and ensure the overall security of the project.
-### Contre-mesures
+### countermeasure
+Threat: Unpatched vulnerabilities in the database
+Countermeasure: Regularly apply updates and security patches to the database management system. Actively monitor security advisories and promptly apply patches when available.
 
-[Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place? Indiquez si vous l'avez implémentée ou non, et si oui : comment? Décrivez brièvement les configurations mises en place.]
+Threat: SQL injection
+Countermeasure: Implement input validation and parameterization techniques to sanitize and validate user input. Use prepared statements or parameterized queries to prevent the execution of malicious SQL code.
 
-[Au quotidien, comment s'assurer que l'application n'est pas compromise? Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? ]
+Threat: Unauthorized access to the database
+Countermeasure: Establish strong authentication and strict access controls to limit database access to authorized users. Utilize strong passwords, multi-factor authentication (MFA), and role-based access controls (RBAC) to restrict privileges.
+
+Threat: Insecure communication between the server and clients
+Countermeasure: Configure HTTPS (HTTP over SSL/TLS) to encrypt communication between the server and clients. Generate and configure a valid SSL/TLS certificate from a trusted Certificate Authority (CA).
+
+Threat: Unauthorized access to the API
+Countermeasure: Set up a firewall to manage and control access to the API. Define strict firewall rules to allow only authorized connections to the API and block unauthorized access attempts.
+
+These countermeasures have been implemented to mitigate the identified threats. Specific configurations were made for each countermeasure using the security features of the tools, frameworks, and services utilized. Thorough testing was conducted to ensure the effectiveness of these countermeasures, and continuous monitoring processes are in place to detect and respond to new potential threats.
+
 ## Legal Framework
-### Contraintes légales
 
-[Présentation des contraintes légales s'appliquant à votre application]
-### Mise en oeuvre de ces contraintes
+### Legal Constraints
 
-[Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet]
+Within the scope of this application, several legal constraints apply, including:
+
+1. Confidentiality of personal data: It is crucial to comply with regulations regarding the protection of personal data, such as the General Data Protection Regulation (GDPR). This includes obtaining user consent for the collection and processing of their personal data, as well as implementing appropriate security measures to ensure confidentiality.
+
+2. Intellectual property: It is essential to respect intellectual property rights, such as copyrights and trademarks. Any use of protected content must be done with the necessary permissions and in compliance with applicable laws.
+
+### Implementation of these Constraints
+
+To comply with the legal framework, the following measures will be implemented within this project:
+
+1. Protection of personal data: A clear privacy policy has been developed to inform users about the collection and processing of their data. Personal data is securely stored, with encryption and restricted access measures in place.
+
+2. Respect for intellectual property rights: All resources used in the application, such as images, logos, and text, have been legally obtained and adhere to intellectual property rights. Proper licenses have been obtained, where applicable.
+
 ## Security Summary
 
-[D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi?]
+Based on our analysis, the implemented security measures are deemed sufficient to meet the mentioned legal constraints. The measures for protecting personal data and respecting intellectual property rights are in compliance with applicable regulations. However, it is important to note that security is an ongoing process, and it is necessary to remain vigilant and update security measures in response to evolving regulations and potential threats.
