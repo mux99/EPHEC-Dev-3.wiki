@@ -55,9 +55,9 @@ Trello was still useful, although we believe that for this project, using Discor
 | --- | --- | --- | --- | --- |
 | Learning | no idea, so much |    1-20h    |         ~10h          |        5h       |
 | User Stories   | 5-7h |    10-15h   |         5h          |        5h       |
-| implementation | 500+ who knows |    +-75h    |         ~100h          |        5h       |
+| implementation | 500+ who knows |    +-80h    |         ~100h          |        5h       |
 | Wiki           | 5-8h |more than 15h|         ~10h          |        5h       |
-| **Total**      |   **700+ lost count**    | **115h**    |      **130h**       |     **130h**    |
+| **Total**      |   **700+ lost count**    | **120h**    |      **130h**       |     **130h**    |
 |                |               |             |                     |                 |
 | Commits        | ![](https://cdn.discordapp.com/attachments/1081507557023170620/1114630802236506122/image.png) |     39      |         31          |                 |
 
