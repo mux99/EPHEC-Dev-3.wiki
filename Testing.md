@@ -1,27 +1,24 @@
 # Overview of Tests
 
-[Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
+For our tests, we have only done integration tests as there is hardly anything that can be unit tested and we didn't have time to make e2e tests. For the testing framework, we used Rails built-in test helper and assertions.
 
 ## Unit tests: Review
 
-[A indiquer : 
-- le nombre de test, 
-- le code coverage
-- la méthodologie pour le choix des valeurs d'input, 
-- les tableaux input/output utilisés pour construire les tests 
-- si possible la couverture des tests concernés.  
-- Le lien vers le code des tests en question
-- si cela est relevant, l'étudiant qui a mis en place le système permettant d'effectuer les tests.
-]
+N/A
 
 ## Integration tests: Review
 
-[Idem]
+The tests are organized as followed: endpoints for each http verb are grouped into one test, and there is firstly one or more test with valid parameters then a few tests with invalid parameters. What is tested: HTTP status code, return value format when applicable and record modification when applicable.
+The choice for input value isn't very important as the behavior of the code doesn't change much depending on the value. The only differences are the results when inputting valid or invalid values. The behavior when the value is invalid does change depending on the endpoint however:  
+* `GET`: only fails when the requested resource doesn't exist, in which case it will raise an `ActiveRecord::RecordNotFound` exception
+* `POST`: failure depends on the endpoints, it can either be a 409 error code (if the resource created already exist), 401 code (bad password) or `ActiveRecord::RecordNotFound` exception
+* `PUT`: `ActiveRecord::RecordNotFound` exception
+* `DELETE`: `ActiveRecord::RecordNotFound` exception
 
 
 ## End-to-end tests: Review
 
-[Idem] 
+N/A
 
 ## General results of the tests
 
