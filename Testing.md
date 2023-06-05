@@ -64,6 +64,23 @@ Dummy (valid)|  data:
 || user id and invalid project id | ActiveRecord::RecordNotFound | |
 || project id and project owner's id | 403 status | |
 
+#### Timeline tests
+|Route tested|Input Value(s)|Expected output(s)|Received Output OK?|
+|---|---|---|---|
+|GET /api/projects/:id/timelines/:tid | id of a project and a timeline | 200 status <br> timeline's info | <- |
+|| invalid project id | ActiveRecord::RecordNotFound | <- |
+|| project id and invalid timeline id | ActiveRecord::RecordNotFound | <- |
+|POST /api/projects/:id/timelines | id of a project | 201 status <br> id of the newly created timeline | <- |
+|| invalid id | ActiveRecord::RecordNotFound | <- |
+|PUT /api/timelines/:id | n: "new name" | 204 status <br> timeline.name == "new name" | <- |
+|| d: "new desc" | 204 status <br> timeline.description == "new desc" | <- |
+|| s: "2005/02/03" e: "2009/01/02" | 204 status <br> timeline.start == "2005/02/03" <br> timeline.end == "2009/01/02" | <- |
+|| invalid id | ActiveRecord::RecordNotFound | <- |
+|DELETE /api/timelines/:id | id of a timeline | 204 status <br> timeline doesn't exist <br> reference to timeline in ProjectsTimeline doesn't exist | <- |
+|| invalid id | ActiveRecord::RecordNotFound | <- |
+
+
+
 ## End-to-end tests: Review
 
 N/A
