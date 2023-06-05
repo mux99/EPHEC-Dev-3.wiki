@@ -43,6 +43,7 @@ Dummy (valid)|  data:
 | | header containing an invalid token | 401 status | <- |
 
 #### Project endpoints
+[Code](https://github.com/mux99/TimeWeaver/blob/main/BACKEND/test/controllers/projects_controller_test.rb)
 |Route tested|Input Value(s)|Expected output(s)|Received Output OK?|
 |---|---|---|---|
 |GET /api/projects/:id | id of a project | 200 status <br> project's info | <- |
@@ -65,6 +66,7 @@ Dummy (valid)|  data:
 || project id and project owner's id | 403 status | <- |
 
 #### Timeline tests
+[Code](https://github.com/mux99/TimeWeaver/blob/main/BACKEND/test/controllers/timelines_controller_test.rb)
 |Route tested|Input Value(s)|Expected output(s)|Received Output OK?|
 |---|---|---|---|
 |GET /api/projects/:id/timelines/:tid | id of a project and a timeline | 200 status <br> timeline's info | <- |
