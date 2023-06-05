@@ -25,21 +25,44 @@ Dummy (valid)|  data:
 * timeline  
 
 #### User endpoints
+[Code](https://github.com/mux99/TimeWeaver/blob/main/BACKEND/test/controllers/users_controller_test.rb)
 |Route tested|Input Value(s)|Expected output(s)|Received Output OK?|
 |---|---|---|---|
 |GET /api/me | header containing `token` | 200 status and user's info | <- |
-|GET /api/me | header containing an invalid token | 401 status | <- |
-|GET /api/user_projects | header containing `token` | 200 status and a list of a user's projects | <- |
-|GET /api/user_projects | header containing an invalid token | 401 status | <- |
+| | header containing an invalid token | 401 status | <- |
+|GET /api/user_projects | header containing `token` | 200 status <br> list of a user's projects | <- |
+| | header containing an invalid token | 401 status | <- |
 |POST /api/users | an email that isn't in the DB, username and password| 201 status | <- |
-|POST /api/users | an email that exist in the DB, username and password | 409 status | <- |
+| | an email that exist in the DB, username and password | 409 status | <- |
 |POST /api/login| an email that exist in the DB and password associated with it | 200 status | <- |
-|POST /api/login | an email that doesn't exist in the DB and password | 404 status | <- |
-|POST /api/login | an email and the wrong password | 401 status | <- |
-|DELETE /api/login | header containing `token` | 204 status and no token linked to that user | <- |
-|DELETE /api/login | header containing an invalid token | 401 status | <- |
-|DELETE /api/me | header containing `token` | 204 status and user deleted | <- |
+| | an email that doesn't exist in the DB and password | 404 status | <- |
+| | an email and the wrong password | 401 status | <- |
+|DELETE /api/login | header containing `token` | 204 status <br> no token linked to that user | <- |
+| | header containing an invalid token | 401 status | <- |
+|DELETE /api/me | header containing `token` | 204 status <br> user deleted | PG::ForeignKeyViolation |
+| | header containing an invalid token | 401 status | <- |
 
+#### Project endpoints
+|Route tested|Input Value(s)|Expected output(s)|Received Output OK?|
+|---|---|---|---|
+|GET /api/projects/:id | id of a project | 200 status <br> project's info | <- |
+| | invalid id | ActiveRecord::RecordNotFound exception | <- |
+|GET /api/projects/:id/users | id of a project | 200 status <br> list of the members of a project | <- |
+|| invalid id | ActiveRecord::RecordNotFound exception | <- |
+|GET /api/projects_dl/:id | id of a project | 200 status <br> project's info | <- |
+|| invalid id | ActiveRecord::RecordNotFound | <- |
+|POST /api/projects | header containing `token` | 201 status <br> id of the new project | <- |
+| | header containing an invalid token | 401 status | <- |
+|PUT /api/projects/:id | n: "new_name" | 204 status <br> project.name == "new_name" | <- |
+| | d: "wow a new description!" | 204 status <br>project.description == "wow a new description!" | <- |
+| | v: false | 204 status <br>project.visibility == false | <- |
+| | e: "stuff@stuff.com" | 204 status <br> user linked to "stuff@stuff.com" is a member of the project | <- |
+|DELETE /api/projects/:id | id of a project | 204 status <br> project no longer exists | <- |
+| | invalid id | ActiveRecord::RecordNotFound | <- |
+|DELETE /api/projects/:id/user | id of a project and id of a member | 204 <br> given user is no longer a member of the project | <- |
+| | project id and invalid user id | ActiveRecord::RecordNotFound | |
+|| user id and invalid project id | ActiveRecord::RecordNotFound | |
+|| project id and project owner's id | 403 status | |
 
 ## End-to-end tests: Review
 
