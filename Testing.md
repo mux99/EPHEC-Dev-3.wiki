@@ -60,9 +60,9 @@ Dummy (valid)|  data:
 |DELETE /api/projects/:id | id of a project | 204 status <br> project no longer exists | <- |
 | | invalid id | ActiveRecord::RecordNotFound | <- |
 |DELETE /api/projects/:id/user | id of a project and id of a member | 204 <br> given user is no longer a member of the project | <- |
-| | project id and invalid user id | ActiveRecord::RecordNotFound | |
-|| user id and invalid project id | ActiveRecord::RecordNotFound | |
-|| project id and project owner's id | 403 status | |
+| | project id and invalid user id | ActiveRecord::RecordNotFound | <- |
+|| user id and invalid project id | ActiveRecord::RecordNotFound | <- |
+|| project id and project owner's id | 403 status | <- |
 
 #### Timeline tests
 |Route tested|Input Value(s)|Expected output(s)|Received Output OK?|
