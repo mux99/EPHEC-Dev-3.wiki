@@ -70,16 +70,16 @@ In order to have correct data to work with, some dummy valid records are created
 [Code](https://github.com/mux99/TimeWeaver/blob/main/BACKEND/test/controllers/timelines_controller_test.rb)
 |Route tested|Input Value(s)|Expected output(s)|Received Output OK?|
 |---|---|---|---|
-|GET /api/projects/:id/timelines/:tid | id of a project and a timeline | 200 status <br> timeline's info | <- |
+|GET /api/projects/:id/timelines/:tid | id of dummy_project and dummy_timeline | 200 status <br> dummy_timeline's info | <- |
 || invalid project id | ActiveRecord::RecordNotFound | <- |
-|| project id and invalid timeline id | ActiveRecord::RecordNotFound | <- |
-|POST /api/projects/:id/timelines | id of a project | 201 status <br> id of the newly created timeline | <- |
+|| dummy_project id and invalid timeline id | ActiveRecord::RecordNotFound | <- |
+|POST /api/projects/:id/timelines | id of dummy_project | 201 status <br> id of the newly created timeline | <- |
 || invalid id | ActiveRecord::RecordNotFound | <- |
 |PUT /api/timelines/:id | n: "new name" | 204 status <br> timeline.name == "new name" | <- |
 || d: "new desc" | 204 status <br> timeline.description == "new desc" | <- |
 || s: "2005/02/03" e: "2009/01/02" | 204 status <br> timeline.start == "2005/02/03" <br> timeline.end == "2009/01/02" | <- |
 || invalid id | ActiveRecord::RecordNotFound | <- |
-|DELETE /api/timelines/:id | id of a timeline | 204 status <br> timeline doesn't exist <br> reference to timeline in ProjectsTimeline doesn't exist | <- |
+|DELETE /api/timelines/:id | id of dummy_timeline | 204 status <br> dummy_timeline doesn't exist <br> reference to dummy_timeline in ProjectsTimeline doesn't exist | <- |
 || invalid id | ActiveRecord::RecordNotFound | <- |
 
 
