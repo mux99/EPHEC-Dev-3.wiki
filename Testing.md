@@ -18,7 +18,7 @@ The choice for input value isn't very important as the behavior of the code does
 * `DELETE`: `ActiveRecord::RecordNotFound` exception
 
 ### I/O Tables
-Dummy data:
+Dummy (valid)|  data:
 * project
 * user
 * token
@@ -36,6 +36,9 @@ Dummy data:
 |POST /api/login| an email that exist in the DB and password associated with it | 200 status | <- |
 |POST /api/login | an email that doesn't exist in the DB and password | 404 status | <- |
 |POST /api/login | an email and the wrong password | 401 status | <- |
+|DELETE /api/login | header containing `token` | 204 status and no token linked to that user | <- |
+|DELETE /api/login | header containing an invalid token | 401 status | <- |
+|DELETE /api/me | header containing `token` | 204 status and user deleted | <- |
 
 
 ## End-to-end tests: Review
