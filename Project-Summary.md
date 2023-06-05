@@ -22,6 +22,8 @@ I have made significant contributions to the frontend of the application, both i
 In addition to my contributions on the technical front, I believe I have played a role in helping the team organize and meet project deadlines.
 
 ## Cruquenaire Achille
+Most of my contributions are related to the backend of the application, those include setting up the database and Rails project, as well as most of the API endpoints.
+In addition, I helped the other team members with the backend by teaching them the basics of Ruby and Rails as well as giving them some good resources about those and helping them setting up the database and project as they encountered some issues with that in the beginning.
 
 ## Gendebien Jonas
 
