@@ -59,7 +59,7 @@ Trello was still useful, although we believe that for this project, using Discor
 | Wiki           | 5-8h |more than 15h|         ~10h          |        5h       |
 | **Total**      |   **700+ lost count**    | **120h**    |      **130h**       |     **130h**    |
 |                |               |             |                     |                 |
-| Commits        | ![](https://cdn.discordapp.com/attachments/1081507557023170620/1114630802236506122/image.png) |     39      |         31          |                 |
+| Commits        | ![](https://cdn.discordapp.com/attachments/1081507557023170620/1114630802236506122/image.png) | ![image](https://github.com/mux99/TimeWeaver/assets/92318644/cb0f1689-6c83-493a-886b-923f584f4294)|         31          |                 |
 
 
 # Overall Achievement Summary
