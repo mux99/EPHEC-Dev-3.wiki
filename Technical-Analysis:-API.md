@@ -1,4 +1,5 @@
 # API
+**be advised: some endpoints have chaged**
 ## User specific endpoints
 |Endpoint|Input|Output|Token?|Description|
 | --- | --- | --- | --- | --- |
