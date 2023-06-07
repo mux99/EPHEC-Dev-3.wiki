@@ -59,7 +59,7 @@ Trello was still useful, although we believe that for this project, using Discor
 | Wiki           | 5-8h |more than 15h|         ~10h          |        5h       |
 | **Total**      |   **700+ lost count**    | **120h**    |      **130h**       |     **130h**    |
 |                |               |             |                     |                 |
-| Commits        | 97 | 47 |         47          |                 |
+| Commits        | 97 | 47 |47|/|
 
 
 # Overall Achievement Summary
