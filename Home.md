@@ -25,7 +25,7 @@ The client wants a tool to manage events timelines for creative works. The appli
 * Database: `PostgreSQL`
 
 # Project website
-[website project](timeweaver.m2-7.ephec-ti.be)
+[website project](http://timeweaver.m2-7.ephec-ti.be)
 
 # link to tools
 [Trello](https://trello.com/b/1DLdRmif/us-client)  
